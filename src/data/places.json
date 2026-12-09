@@ -1,0 +1,1285 @@
+{
+  "_meta": {
+    "schema": 1,
+    "note": "Pilot set of 11 places. Every road value is approximate and comes from the sources named in each gateway. A blank value means no source was found, not zero."
+  },
+  "places": [
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "state": "Delhi",
+      "kind": "city",
+      "lat": 28.61,
+      "lon": 77.21,
+      "aliases": [
+        "New Delhi"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DEL",
+          "name": "Indira Gandhi International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; the city-gateway status is common knowledge and was not re-checked against a source in this build.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "NDLS",
+          "name": "New Delhi railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; the city-gateway status is common knowledge and was not re-checked against a source in this build.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "nagpur",
+      "name": "Nagpur",
+      "state": "Maharashtra",
+      "kind": "city",
+      "lat": 21.15,
+      "lon": 79.09,
+      "aliases": [],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "NAG",
+          "name": "Dr. Babasaheb Ambedkar International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; the city-gateway status is common knowledge and was not re-checked against a source in this build.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "NGP",
+          "name": "Nagpur Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; the city-gateway status is common knowledge and was not re-checked against a source in this build.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "manali",
+      "name": "Manali",
+      "state": "Himachal Pradesh",
+      "kind": "hill_station",
+      "lat": 32.24,
+      "lon": 77.19,
+      "aliases": [
+        "Kullu Manali",
+        "Kullu-Manali"
+      ],
+      "advisory": "Mountain roads can be slowed or closed by weather and landslides. Check current road status and official advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "KUU",
+          "name": "Kullu-Manali Airport (Bhuntar)",
+          "verified_on": "2026-10-31",
+          "source": "About 50 km: agoda.com, indianholiday.com, trawell.in and thehosteller.com agree. No driving time was found in the sources, so none is given.",
+          "road_km_low": 50,
+          "road_km_high": 50,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Bhuntar is near Kullu, not in Manali; a road transfer is always needed. Flight availability varies; check airlines."
+        },
+        {
+          "kind": "railhead",
+          "code": "CDG",
+          "name": "Chandigarh railway station",
+          "verified_on": "2026-10-31",
+          "source": "Sources disagree: 275 km (Wikipedia, Chanderkhani), 282 km (Wikipedia, Mall Road), 305 km (indianholiday.com), 310 km (goindigo.in), 315 km (thehosteller.com), 316 km (Wikipedia). Range shown. No driving time was found.",
+          "road_km_low": 275,
+          "road_km_high": 316,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Broad-gauge railhead; Manali itself has no railway station."
+        },
+        {
+          "kind": "railhead",
+          "code": "JDNX",
+          "name": "Joginder Nagar railway station",
+          "verified_on": "2026-10-31",
+          "source": "Sources disagree widely: 95 km (agoda.com), 135 km (Wikipedia), 143 km (trawell.in), 145 km (justwravel.com), 166 km (yatra.com, thehosteller.com). Range shown. No driving time was found.",
+          "road_km_low": 95,
+          "road_km_high": 166,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Narrow-gauge railhead. One travel guide (travelcoffee.in) calls it less practical than Chandigarh because of limited connectivity."
+        }
+      ],
+      "seasonal_notes": [
+        {
+          "months": [
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "Rohtang Pass is normally closed by snow from about December to April, so do not plan a Rohtang visit in these months. The Atal Tunnel to Lahaul usually stays open but can close for hours or days after heavy snow. Solang Valley is reported to stay open without a permit.",
+          "source": "travelcoffee.in (Rohtang Pass in December), trivenicabs.in (Rohtang and Atal Tunnel seasons), discoverkullumanali.in (highway status log).",
+          "verified_on": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "id": "darjeeling",
+      "name": "Darjeeling",
+      "state": "West Bengal",
+      "kind": "hill_station",
+      "lat": 27.04,
+      "lon": 88.26,
+      "aliases": [
+        "Darjiling",
+        "Darjeling"
+      ],
+      "advisory": "Hill roads can be disrupted by landslides, especially in the monsoon. Check current road status and official advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "IXB",
+          "name": "Bagdogra Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 67-76 km and 2.5-3 hours by car: darjeeling-tourism.com (76 km, 3 h), sinclairshotels.com (69 km, 3 h), windamerehotel.com (2.5 h). One outlier source (95 km) was ignored.",
+          "road_km_low": 67,
+          "road_km_high": 76,
+          "road_minutes_low": 150,
+          "road_minutes_high": 180,
+          "last_mile": [
+            "taxi"
+          ],
+          "notes": "Pre-paid taxis at the airport; shared taxis and buses were reported as not available from here."
+        },
+        {
+          "kind": "railhead",
+          "code": "NJP",
+          "name": "New Jalpaiguri railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 70-90 km and about 3 hours by car: sinclairshotels.com (70 km), indianholiday.com (73 km), darjeeling-tourism.com (76 km), darjeeling.gov.in (88 km), jcbose.ac.in (90 km).",
+          "road_km_low": 70,
+          "road_km_high": 90,
+          "road_minutes_low": 180,
+          "road_minutes_high": 180,
+          "last_mile": [
+            "taxi",
+            "shared_jeep",
+            "toy_train"
+          ],
+          "notes": "The Darjeeling Himalayan Railway (toy train) from NJP takes about 7-7.5 hours (kupi.com, windamerehotel.com)."
+        }
+      ]
+    },
+    {
+      "id": "srinagar",
+      "name": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "kind": "city",
+      "lat": 34.08,
+      "lon": 74.8,
+      "aliases": [
+        "Shrinagar"
+      ],
+      "advisory": "Check current road and rail status and official travel advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "SXR",
+          "name": "Srinagar International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; the city-gateway status is common knowledge and was not re-checked against a source in this build.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "SINA",
+          "name": "Srinagar railway station",
+          "verified_on": "2026-10-31",
+          "source": "Rail reaches Srinagar: Katra-Srinagar Vande Bharat started June 2025 (theweek.in) and was extended to Jammu Tawi in 2026 (indiatvnews.com, thehitavada.com). The station code is from Indian Railways convention and is not checked here.",
+          "in_place": true,
+          "notes": "Jammu-Srinagar is reported at under five hours by Vande Bharat. Confirm the current timetable before travel."
+        }
+      ]
+    },
+    {
+      "id": "shimla",
+      "name": "Shimla",
+      "state": "Himachal Pradesh",
+      "kind": "hill_station",
+      "lat": 31.1,
+      "lon": 77.17,
+      "aliases": [
+        "Simla"
+      ],
+      "advisory": "Mountain roads can be slowed or closed by weather and snow. Check current road status and official advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "SLV",
+          "name": "Shimla Airport (Jubbarhatti)",
+          "verified_on": "2026-10-31",
+          "source": "About 20-25 km: hpshimla.nic.in (23 km), sotc.in (about 20 km), Outlook Traveller (25 km), housing.com (25 km), kupi.com (22 km). No driving time found.",
+          "road_km_low": 20,
+          "road_km_high": 25,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Very small airport; the district site says it has limited functioning depending on the season and weather. Check airlines."
+        },
+        {
+          "kind": "airport",
+          "code": "IXC",
+          "name": "Chandigarh International Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 113-125 km: Outlook Traveller (113 km, about 3.5 h), hpshimla.nic.in (120 km), explurger (115-125 km). Time about 3.2-4 h by road: kupi.com (3 h 11 min for 111 km), travelcoffee.in (3.5-4 h), indianholiday.com (3 h 49 min).",
+          "road_km_low": 113,
+          "road_km_high": 125,
+          "road_minutes_low": 190,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "One guide (explurger) calls it a more practical option than Shimla's small airport."
+        },
+        {
+          "kind": "railhead",
+          "code": "KLK",
+          "name": "Kalka railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 80-90 km by road: travelcoffee.in (80 km, about 3 h), Outlook Traveller (89 km), housing.com (90 km), hpscb.bank.in (90 km, about 3.5 h by bus). The narrow-gauge toy train covers about 96 km in 5-6 hours.",
+          "road_km_low": 80,
+          "road_km_high": 90,
+          "road_minutes_low": 180,
+          "road_minutes_high": 210,
+          "last_mile": [
+            "taxi",
+            "bus",
+            "toy_train"
+          ],
+          "notes": "Broad-gauge railhead; the Kalka-Shimla toy train (UNESCO World Heritage) takes about 5-6 hours."
+        },
+        {
+          "kind": "railhead",
+          "code": "CDG",
+          "name": "Chandigarh railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 111-120 km, 3.2-4 h by road: kupi.com (111 km, 3 h 11 min), indianholiday.com (115 km, 3 h 49 min), travelcoffee.in (114-120 km, 3.5-4 h).",
+          "road_km_low": 111,
+          "road_km_high": 120,
+          "road_minutes_low": 190,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dharamshala",
+      "name": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "kind": "hill_station",
+      "lat": 32.22,
+      "lon": 76.32,
+      "aliases": [
+        "Dharamsala",
+        "McLeod Ganj",
+        "Mcleodganj"
+      ],
+      "advisory": "Mountain roads can be slowed or closed by weather and landslides. Check current road status and official advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DHM",
+          "name": "Kangra Airport (Gaggal)",
+          "verified_on": "2026-10-31",
+          "source": "About 12-15 km: sotc.in (12 km), goibibo (about 12 km), kupi.com (13.4 km), juit.ac.in (14 km), hostelz (15 km to McLeod Ganj). No driving time found for Dharamshala itself.",
+          "road_km_low": 12,
+          "road_km_high": 15,
+          "last_mile": [
+            "taxi"
+          ],
+          "notes": "Small airport; availability varies. Check airlines."
+        },
+        {
+          "kind": "railhead",
+          "code": "PTK",
+          "name": "Pathankot Junction railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 85-92 km: goindigo.in (85 km), hpkangra.nic.in (88 km from Pathankot Cantt), housing.com (85.7 km), goibibo (92 km). Time about 2.5-3.4 h: housing.com (about 2 h 30 min), kupi.com (2 h 44 min), hostelz (about 3 h), housing.com bus (3 h 25 min).",
+          "road_km_low": 85,
+          "road_km_high": 92,
+          "road_minutes_low": 150,
+          "road_minutes_high": 205,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "There is no railway station in Dharamshala; Pathankot Cantt is the neighbouring station."
+        }
+      ]
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "state": "Uttarakhand",
+      "kind": "city",
+      "lat": 30.09,
+      "lon": 78.27,
+      "aliases": [
+        "Hrishikesh"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DED",
+          "name": "Jolly Grant Airport (Dehradun)",
+          "verified_on": "2026-10-31",
+          "source": "Sources disagree: 15 km (trawell.in), 15.5 km (thrillophilia), 18 km (Outlook), 21 km (indiahikes), 35 km (dehradun.nic.in, retreat.guru). Time 20-60 min: thrillophilia (20-30 min), hostelz (40 min), retreat.guru (35-60 min). Range shown.",
+          "road_km_low": 15,
+          "road_km_high": 35,
+          "road_minutes_low": 30,
+          "road_minutes_high": 60,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "The airport is near Dehradun but closer to Rishikesh than to Dehradun city."
+        },
+        {
+          "kind": "railhead",
+          "code": "RKSH",
+          "name": "Rishikesh railway station",
+          "verified_on": "2026-10-31",
+          "source": "The station is in the city; thrillophilia and retreat.guru say train frequency is limited, with only a couple of slow trains each day.",
+          "in_place": true,
+          "notes": "Few trains stop here; most visitors use Haridwar."
+        },
+        {
+          "kind": "railhead",
+          "code": "HW",
+          "name": "Haridwar Junction railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 21-26 km: indiahikes (21 km), hostelz (24 km, about 30 min), thrillophilia and dehradun.nic.in (25 km), trawell.in (26 km). The station code HW is not checked against a source in this build.",
+          "road_km_low": 21,
+          "road_km_high": 26,
+          "road_minutes_low": 30,
+          "road_minutes_high": 30,
+          "last_mile": [
+            "taxi",
+            "bus",
+            "auto"
+          ],
+          "notes": "Well connected by rail to Delhi, Mumbai, Kolkata and Lucknow."
+        }
+      ]
+    },
+    {
+      "id": "gangtok",
+      "name": "Gangtok",
+      "state": "Sikkim",
+      "kind": "hill_station",
+      "lat": 27.33,
+      "lon": 88.61,
+      "aliases": [],
+      "advisory": "Hill roads can be disrupted by landslides, especially in the monsoon. Check current road status and official advisories before you travel. Some areas of Sikkim need permits.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "PYG",
+          "name": "Pakyong Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 27-35 km: kupi.com (27.4 km), gangtokdistrict.nic.in (about 32 km), happyfares.in (about 30 km, 1-1.5 h), others up to 35 km.",
+          "road_km_low": 27,
+          "road_km_high": 35,
+          "road_minutes_low": 60,
+          "road_minutes_high": 90,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Sikkim's own airport; happyfares.in and darjeeling-tourism.com describe flights as limited and weather-dependent. Check airlines."
+        },
+        {
+          "kind": "airport",
+          "code": "IXB",
+          "name": "Bagdogra Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 120-126 km, 4-5 h: gangtokdistrict.nic.in (124.5 km, about 4 h), darjeeling-tourism.com (126 km, about 4.5 h), happyfares.in (about 125 km, 4-5 h), lighttravelaction.com (120 km, about 4 h).",
+          "road_km_low": 120,
+          "road_km_high": 126,
+          "road_minutes_low": 240,
+          "road_minutes_high": 270,
+          "last_mile": [
+            "taxi",
+            "shared_cab",
+            "helicopter"
+          ],
+          "notes": "Gangtok itself has no airport or railway station, so Bagdogra is the main gateway. A helicopter service is also reported."
+        },
+        {
+          "kind": "railhead",
+          "code": "NJP",
+          "name": "New Jalpaiguri railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 117-125 km: pickyourtrail (117 km), discoverwithdheeraj (118 km), gangtokdistrict.nic.in and happyfares.in (125 km). Time 3-5 h: vargiskhan (3-4 h), darjeeling-tourism.com (about 4.5 h), happyfares.in (4-5 h). One outlier source (148 km) was ignored.",
+          "road_km_low": 117,
+          "road_km_high": 125,
+          "road_minutes_low": 180,
+          "road_minutes_high": 300,
+          "last_mile": [
+            "taxi",
+            "shared_cab",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leh",
+      "name": "Leh",
+      "state": "Ladakh",
+      "kind": "hill_station",
+      "lat": 34.16,
+      "lon": 77.58,
+      "aliases": [
+        "Ladakh",
+        "Leh Ladakh"
+      ],
+      "advisory": "Leh is at high altitude, so allow time to acclimatise. Check current road status and official advisories before you travel.",
+      "seasonal_notes": [
+        {
+          "months": [
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "Both road routes to Ladakh (Manali-Leh and Srinagar-Leh) are normally closed by snow in these months, so Ladakh is reached by air.",
+          "source": "leh.nic.in (Srinagar-Leh open May to Nov/Dec; Manali-Leh from May/June to Sept/Oct), honeyguideapps.com (Manali-Leh closed late September to May; Srinagar-Leh closed mid October to April).",
+          "verified_on": "2026-10-31"
+        }
+      ],
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "IXL",
+          "name": "Kushok Bakula Rimpochee Airport",
+          "verified_on": "2026-10-31",
+          "source": "The airport is about 4-8 km from the city centre: lehladakhtaxis.com (4 km), kashmirtravels.com (6 km), indianholiday.com (about 8 km, 20 min).",
+          "in_place": true,
+          "notes": "Several sources describe it as the only reliable way in during winter."
+        },
+        {
+          "kind": "railhead",
+          "code": "JAT",
+          "name": "Jammu Tawi railway station",
+          "verified_on": "2026-10-31",
+          "source": "There is no railway in Ladakh (ekaxp.in). Jammu Tawi is named as the nearest railhead: 680 km (ekaxp.in, indianholiday.com), 681-687 km (tourmyindia.com), about 700 km (aertrip), 812 km (discoverwithdheeraj). Sources give 15-17 hours (indianholiday.com) and 2-3 days with overnight halts (discoverwithdheeraj), so no time is given.",
+          "road_km_low": 680,
+          "road_km_high": 812,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "An overland journey of one to three days that depends on the season; the highways are closed by snow in winter."
+        }
+      ]
+    },
+    {
+      "id": "munnar",
+      "name": "Munnar",
+      "state": "Kerala",
+      "kind": "hill_station",
+      "lat": 10.09,
+      "lon": 77.06,
+      "aliases": [],
+      "advisory": "Hill roads can be disrupted by heavy rain and landslides, especially in the monsoon. Check current road status and official advisories before you travel.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "COK",
+          "name": "Cochin International Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 100-125 km: tapioca.co.in (100 km, about 3 h), Wikipedia (110 km), abadhotels (104 km), adventure.tourism.gov.in (110-120 km), Outlook Traveller (125 km). Time 2.5-4 h: a route estimate of 2 h 30 min (99 km), 3 h (tapioca.co.in), 3.5-4 h (happyfares.in).",
+          "road_km_low": 100,
+          "road_km_high": 125,
+          "road_minutes_low": 150,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "AWY",
+          "name": "Aluva railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 109-120 km: Wikipedia (109-110 km), munnar.com (110 km), Outlook Traveller (120 km). About 3.5-4 h by road per happyfares.in. The station code is from tapioca.co.in.",
+          "road_km_low": 109,
+          "road_km_high": 120,
+          "road_minutes_low": 210,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "KSRTC buses to Munnar run from here; Munnar has no railway station."
+        },
+        {
+          "kind": "railhead",
+          "code": "ERS",
+          "name": "Ernakulam Junction railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 125-135 km: munnar.com (125 km), Wikipedia (126 km), tripoto (130 km), locationscout.net (135 km, about 4.5 h). The station code is from tapioca.co.in.",
+          "road_km_low": 125,
+          "road_km_high": 135,
+          "road_minutes_low": 240,
+          "road_minutes_high": 270,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Many long-distance trains terminate here."
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "kind": "city",
+      "lat": 18.92,
+      "lon": 72.83,
+      "aliases": [
+        "Bombay"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "BOM",
+          "name": "Chhatrapati Shivaji Maharaj International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "CSMT",
+          "name": "Chhatrapati Shivaji Maharaj Terminus",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "MMCT",
+          "name": "Mumbai Central railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "bengaluru",
+      "name": "Bengaluru",
+      "state": "Karnataka",
+      "kind": "city",
+      "lat": 12.97,
+      "lon": 77.59,
+      "aliases": [
+        "Bangalore",
+        "Bangaluru"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "BLR",
+          "name": "Kempegowda International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "SBC",
+          "name": "KSR Bengaluru City Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "state": "West Bengal",
+      "kind": "city",
+      "lat": 22.57,
+      "lon": 88.36,
+      "aliases": [
+        "Calcutta"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "CCU",
+          "name": "Netaji Subhas Chandra Bose International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "HWH",
+          "name": "Howrah Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "kind": "city",
+      "lat": 13.08,
+      "lon": 80.27,
+      "aliases": [
+        "Madras"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "MAA",
+          "name": "Chennai International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "MAS",
+          "name": "MGR Chennai Central",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "state": "Telangana",
+      "kind": "city",
+      "lat": 17.38,
+      "lon": 78.48,
+      "aliases": [],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "HYD",
+          "name": "Rajiv Gandhi International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "SC",
+          "name": "Secunderabad Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "state": "Goa",
+      "kind": "beach",
+      "lat": 15.3,
+      "lon": 74.0,
+      "aliases": [
+        "Panaji",
+        "North Goa",
+        "South Goa"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "GOI",
+          "name": "Goa International Airport (Dabolim)",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "MAO",
+          "name": "Madgaon Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "THVM",
+          "name": "Thivim railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "kind": "heritage",
+      "lat": 26.91,
+      "lon": 75.79,
+      "aliases": [
+        "Pink City"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "JAI",
+          "name": "Jaipur International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "JP",
+          "name": "Jaipur Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "agra",
+      "name": "Agra",
+      "state": "Uttar Pradesh",
+      "kind": "heritage",
+      "lat": 27.18,
+      "lon": 78.01,
+      "aliases": [],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DEL",
+          "name": "Indira Gandhi International Airport (Delhi)",
+          "verified_on": "2026-10-31",
+          "source": "About 210-240 km via Yamuna Expressway: uptourism.gov.in and google maps agree; 3-4 hours by car.",
+          "road_km_low": 210,
+          "road_km_high": 240,
+          "road_minutes_low": 180,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Yamuna Expressway connects Delhi Airport directly to Agra."
+        },
+        {
+          "kind": "railhead",
+          "code": "AGC",
+          "name": "Agra Cantt railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi",
+      "state": "Uttar Pradesh",
+      "kind": "heritage",
+      "lat": 25.32,
+      "lon": 82.97,
+      "aliases": [
+        "Banaras",
+        "Kashi",
+        "Benares"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "VNS",
+          "name": "Lal Bahadur Shastri International Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "BSB",
+          "name": "Varanasi Junction",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "udaipur",
+      "name": "Udaipur",
+      "state": "Rajasthan",
+      "kind": "heritage",
+      "lat": 24.58,
+      "lon": 73.71,
+      "aliases": [
+        "City of Lakes"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "UDR",
+          "name": "Maharana Pratap Airport",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        },
+        {
+          "kind": "railhead",
+          "code": "UDZ",
+          "name": "Udaipur City railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "mussoorie",
+      "name": "Mussoorie",
+      "state": "Uttarakhand",
+      "kind": "hill_station",
+      "lat": 30.46,
+      "lon": 78.07,
+      "aliases": [
+        "Mussorie",
+        "Queen of Hills"
+      ],
+      "advisory": "Mountain roads can be slowed by weekend traffic and monsoon rains. Check local road status before ascending from Dehradun.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DED",
+          "name": "Jolly Grant Airport (Dehradun)",
+          "verified_on": "2026-10-31",
+          "source": "About 55-62 km via Dehradun: uttarakhandtourism.gov.in (58 km, 1.5-2 h).",
+          "road_km_low": 55,
+          "road_km_high": 62,
+          "road_minutes_low": 90,
+          "road_minutes_high": 130,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "DDN",
+          "name": "Dehradun railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 32-38 km: uttarakhandtourism.gov.in (34 km, 1-1.5 h).",
+          "road_km_low": 32,
+          "road_km_high": 38,
+          "road_minutes_low": 60,
+          "road_minutes_high": 90,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nainital",
+      "name": "Nainital",
+      "state": "Uttarakhand",
+      "kind": "hill_station",
+      "lat": 29.38,
+      "lon": 79.46,
+      "aliases": [],
+      "advisory": "Hill roads can face monsoon landslides and winter fog. Check current road conditions from Kathgodam.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "DEL",
+          "name": "Indira Gandhi International Airport (Delhi)",
+          "verified_on": "2026-10-31",
+          "source": "About 290-320 km: nainital.gov.in (300 km, 6-7 h). Major air gateway for international travelers.",
+          "road_km_low": 290,
+          "road_km_high": 320,
+          "road_minutes_low": 330,
+          "road_minutes_high": 420,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Delhi is the primary major air hub for Kumaon; regional airport Pantnagar has limited connectivity."
+        },
+        {
+          "kind": "railhead",
+          "code": "KGM",
+          "name": "Kathgodam railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 34-38 km: nainital.gov.in (35 km, 1-1.5 h).",
+          "road_km_low": 34,
+          "road_km_high": 38,
+          "road_minutes_low": 60,
+          "road_minutes_high": 80,
+          "last_mile": [
+            "taxi",
+            "shared_cab",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ooty",
+      "name": "Ooty",
+      "state": "Tamil Nadu",
+      "kind": "hill_station",
+      "lat": 11.41,
+      "lon": 76.7,
+      "aliases": [
+        "Udhagamandalam",
+        "Ootacamund"
+      ],
+      "advisory": "Ghat roads have 36 hairpin bends and can be slippery in monsoon. Drive with caution.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "CJB",
+          "name": "Coimbatore International Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 85-95 km: tamilnadutourism.tn.gov.in (88 km, 2.5-3.5 h).",
+          "road_km_low": 85,
+          "road_km_high": 95,
+          "road_minutes_low": 150,
+          "road_minutes_high": 210,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "MTP",
+          "name": "Mettupalayam railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 50-55 km by road (52 km, 1.5-2 h) or via UNESCO toy train: tamilnadutourism.tn.gov.in.",
+          "road_km_low": 50,
+          "road_km_high": 55,
+          "road_minutes_low": 100,
+          "road_minutes_high": 130,
+          "last_mile": [
+            "taxi",
+            "bus",
+            "toy_train"
+          ],
+          "notes": "Starting point of Nilgiri Mountain Railway (toy train) to Ooty."
+        },
+        {
+          "kind": "railhead",
+          "code": "CBE",
+          "name": "Coimbatore Junction",
+          "verified_on": "2026-10-31",
+          "source": "About 85-95 km: tamilnadutourism.tn.gov.in (89 km, 2.5-3.5 h).",
+          "road_km_low": 85,
+          "road_km_high": 95,
+          "road_minutes_low": 150,
+          "road_minutes_high": 200,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kodaikanal",
+      "name": "Kodaikanal",
+      "state": "Tamil Nadu",
+      "kind": "hill_station",
+      "lat": 10.23,
+      "lon": 77.49,
+      "aliases": [
+        "Kodai"
+      ],
+      "advisory": "Ghat roads can experience dense fog and mist in the evenings. Travel during daylight when possible.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "IXM",
+          "name": "Madurai Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 130-140 km: dindigul.nic.in (135 km, 3-4 h).",
+          "road_km_low": 130,
+          "road_km_high": 140,
+          "road_minutes_low": 180,
+          "road_minutes_high": 240,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "KQN",
+          "name": "Kodaikanal Road railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 78-85 km: dindigul.nic.in (80 km, 2-2.5 h).",
+          "road_km_low": 78,
+          "road_km_high": 85,
+          "road_minutes_low": 120,
+          "road_minutes_high": 160,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coorg",
+      "name": "Coorg",
+      "state": "Karnataka",
+      "kind": "hill_station",
+      "lat": 12.42,
+      "lon": 75.74,
+      "aliases": [
+        "Kodagu",
+        "Madikeri"
+      ],
+      "advisory": "High rainfall during monsoon months (June to August); roads through the Western Ghats can be slick.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "MYQ",
+          "name": "Mysore Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 125-135 km: karnatakatourism.org (130 km, 2.5-3.5 h).",
+          "road_km_low": 125,
+          "road_km_high": 135,
+          "road_minutes_low": 160,
+          "road_minutes_high": 200,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "MYS",
+          "name": "Mysuru Junction",
+          "verified_on": "2026-10-31",
+          "source": "About 115-125 km: karnatakatourism.org (120 km, 2.5-3 h).",
+          "road_km_low": 115,
+          "road_km_high": 125,
+          "road_minutes_low": 150,
+          "road_minutes_high": 190,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kasol",
+      "name": "Kasol",
+      "state": "Himachal Pradesh",
+      "kind": "hill_station",
+      "lat": 32.01,
+      "lon": 77.31,
+      "aliases": [
+        "Parvati Valley"
+      ],
+      "advisory": "Parvati Valley roads are narrow and can be blocked by falling rocks or heavy monsoon rain.",
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "KUU",
+          "name": "Kullu-Manali Airport (Bhuntar)",
+          "verified_on": "2026-10-31",
+          "source": "About 30-35 km: hpkullu.nic.in (31 km, 1-1.25 h).",
+          "road_km_low": 30,
+          "road_km_high": 35,
+          "road_minutes_low": 50,
+          "road_minutes_high": 75,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "CDG",
+          "name": "Chandigarh railway station",
+          "verified_on": "2026-10-31",
+          "source": "About 260-285 km: hpkullu.nic.in and hrtchp.com (270 km, 6-7.5 h).",
+          "road_km_low": 260,
+          "road_km_high": 285,
+          "road_minutes_low": 360,
+          "road_minutes_high": 450,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pondicherry",
+      "name": "Pondicherry",
+      "state": "Puducherry",
+      "kind": "beach",
+      "lat": 11.93,
+      "lon": 79.83,
+      "aliases": [
+        "Puducherry"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "MAA",
+          "name": "Chennai International Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 145-155 km via East Coast Road (ECR): pondicherrytourism.gov.in (150 km, 2.5-3.5 h).",
+          "road_km_low": 145,
+          "road_km_high": 155,
+          "road_minutes_low": 160,
+          "road_minutes_high": 210,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ],
+          "notes": "Direct road connection via East Coast Road (ECR)."
+        },
+        {
+          "kind": "railhead",
+          "code": "PDY",
+          "name": "Puducherry railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "alleppey",
+      "name": "Alleppey",
+      "state": "Kerala",
+      "kind": "beach",
+      "lat": 9.49,
+      "lon": 76.33,
+      "aliases": [
+        "Alappuzha"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "COK",
+          "name": "Cochin International Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 80-90 km via NH 66: keralatourism.org (85 km, 2-2.5 h).",
+          "road_km_low": 80,
+          "road_km_high": 90,
+          "road_minutes_low": 120,
+          "road_minutes_high": 160,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "ALLP",
+          "name": "Alappuzha railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    },
+    {
+      "id": "jaisalmer",
+      "name": "Jaisalmer",
+      "state": "Rajasthan",
+      "kind": "heritage",
+      "lat": 26.91,
+      "lon": 70.91,
+      "aliases": [
+        "Golden City"
+      ],
+      "advisory": null,
+      "gateways": [
+        {
+          "kind": "airport",
+          "code": "JDH",
+          "name": "Jodhpur Airport",
+          "verified_on": "2026-10-31",
+          "source": "About 270-290 km: tourism.rajasthan.gov.in (280 km, 4-5.5 h). Primary air gateway.",
+          "road_km_low": 270,
+          "road_km_high": 290,
+          "road_minutes_low": 250,
+          "road_minutes_high": 320,
+          "last_mile": [
+            "taxi",
+            "bus"
+          ]
+        },
+        {
+          "kind": "railhead",
+          "code": "JSM",
+          "name": "Jaisalmer railway station",
+          "verified_on": "2026-10-31",
+          "source": "Standard IATA/Indian Railways code; city-gateway status is common knowledge.",
+          "in_place": true
+        }
+      ]
+    }
+  ]
+}

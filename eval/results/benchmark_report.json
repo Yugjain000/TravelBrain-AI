@@ -1,0 +1,916 @@
+{
+  "timestamp": "2026-11-01T06:51:50.014395+00:00",
+  "summary": {
+    "total_queries": 30,
+    "passed_queries": 30,
+    "pass_rate_pct": 100.0,
+    "mean_total_score": 98.33,
+    "mean_grounding_score": 25.0,
+    "mean_domain_score": 23.67,
+    "mean_pacing_score": 24.67,
+    "mean_budget_score": 25.0,
+    "elapsed_seconds": 21.59
+  },
+  "category_breakdown": {
+    "hill_station_winter": {
+      "count": 1,
+      "mean_score": 90.0,
+      "pass_rate_pct": 100.0
+    },
+    "beach_leisure": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "heritage_express": {
+      "count": 2,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "spiritual_heritage": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "luxury_heritage": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "hill_station_summer": {
+      "count": 1,
+      "mean_score": 95.0,
+      "pass_rate_pct": 100.0
+    },
+    "hill_station_monsoon": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "hill_station_lake": {
+      "count": 1,
+      "mean_score": 95.0,
+      "pass_rate_pct": 100.0
+    },
+    "south_hill_station": {
+      "count": 2,
+      "mean_score": 97.5,
+      "pass_rate_pct": 100.0
+    },
+    "nature_plantations": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "backpacker_trek": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "coastal_french": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "backwaters_leisure": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "desert_safari": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "metro_corridor": {
+      "count": 2,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "family_group_vacation": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "solo_short_break": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "tea_estates_himalaya": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "monastery_buddhist": {
+      "count": 1,
+      "mean_score": 95.0,
+      "pass_rate_pct": 100.0
+    },
+    "high_altitude_leh": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "wildlife_nature": {
+      "count": 1,
+      "mean_score": 90.0,
+      "pass_rate_pct": 100.0
+    },
+    "beach_monsoon_advisory": {
+      "count": 1,
+      "mean_score": 95.0,
+      "pass_rate_pct": 100.0
+    },
+    "international_hub": {
+      "count": 2,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "international_longhaul": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "budget_tier_edge_case": {
+      "count": 1,
+      "mean_score": 100.0,
+      "pass_rate_pct": 100.0
+    },
+    "extended_cultural": {
+      "count": 1,
+      "mean_score": 95.0,
+      "pass_rate_pct": 100.0
+    }
+  },
+  "query_results": [
+    {
+      "id": "Q01",
+      "category": "hill_station_winter",
+      "query": "Plan a 5 day trip from Delhi to Manali for 2 people in December",
+      "origin": "Delhi",
+      "destination": "Manali",
+      "duration_days": 5,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 90,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 15,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing curated gateway/railhead transfer details",
+          "Missing monthly climate normals for future trip"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q02",
+      "category": "beach_leisure",
+      "query": "Plan a 4 day trip from Mumbai to Goa for 2 people in January mid-range budget",
+      "origin": "Mumbai",
+      "destination": "Goa",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q03",
+      "category": "heritage_express",
+      "query": "Plan a 3 day weekend trip from Delhi to Jaipur for 2 people budget tier",
+      "origin": "Delhi",
+      "destination": "Jaipur",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "budget",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "heritage_express",
+      "query": "Plan a 2 day weekend trip from Delhi to Agra for 2 people in February",
+      "origin": "Delhi",
+      "destination": "Agra",
+      "duration_days": 2,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "spiritual_heritage",
+      "query": "Plan a 4 day spiritual trip from Delhi to Varanasi for 2 people in November",
+      "origin": "Delhi",
+      "destination": "Varanasi",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q06",
+      "category": "luxury_heritage",
+      "query": "Plan a 4 day luxury romantic trip to Udaipur from Delhi for 2 people in October",
+      "origin": "Delhi",
+      "destination": "Udaipur",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "luxury",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "hill_station_summer",
+      "query": "Plan a 4 day family trip from Delhi to Shimla for 4 people in May mid budget",
+      "origin": "Delhi",
+      "destination": "Shimla",
+      "duration_days": 4,
+      "travellers": 4,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing curated gateway/railhead transfer details"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "hill_station_monsoon",
+      "query": "Plan a 3 day trip from Delhi to Mussoorie in July for 2 people",
+      "origin": "Delhi",
+      "destination": "Mussoorie",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "hill_station_lake",
+      "query": "Plan a 3 day trip from Delhi to Nainital for 2 people in June",
+      "origin": "Delhi",
+      "destination": "Nainital",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing curated gateway/railhead transfer details"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "south_hill_station",
+      "query": "Plan a 4 day trip from Bengaluru to Ooty for 2 people in September",
+      "origin": "Bengaluru",
+      "destination": "Ooty",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing monthly climate normals for future trip"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "south_hill_station",
+      "query": "Plan a 3 day trip from Madurai to Kodaikanal for 2 people in April",
+      "origin": "Madurai",
+      "destination": "Kodaikanal",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q12",
+      "category": "nature_plantations",
+      "query": "Plan a 3 day coffee plantation retreat from Bengaluru to Coorg for 2 people in November",
+      "origin": "Bengaluru",
+      "destination": "Coorg",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "backpacker_trek",
+      "query": "Plan a 5 day budget solo backpacking trip from Delhi to Kasol in October",
+      "origin": "Delhi",
+      "destination": "Kasol",
+      "duration_days": 5,
+      "travellers": 1,
+      "budget_tier": "budget",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "coastal_french",
+      "query": "Plan a 3 day trip from Chennai to Pondicherry for 2 people in December",
+      "origin": "Chennai",
+      "destination": "Pondicherry",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "backwaters_leisure",
+      "query": "Plan a 4 day trip from Kochi to Alleppey for 2 people in January mid budget",
+      "origin": "Kochi",
+      "destination": "Alleppey",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "desert_safari",
+      "query": "Plan a 4 day desert safari trip from Jaipur to Jaisalmer for 2 people in December",
+      "origin": "Jaipur",
+      "destination": "Jaisalmer",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q17",
+      "category": "metro_corridor",
+      "query": "Plan a 3 day business and sightseeing trip from Bengaluru to Chennai for 1 person",
+      "origin": "Bengaluru",
+      "destination": "Chennai",
+      "duration_days": 3,
+      "travellers": 1,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "metro_corridor",
+      "query": "Plan a 3 day trip from Mumbai to Pune for 2 people in August",
+      "origin": "Mumbai",
+      "destination": "Pune",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "budget",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "family_group_vacation",
+      "query": "Plan a 5 day family trip from Mumbai to Goa for 5 people in November luxury tier",
+      "origin": "Mumbai",
+      "destination": "Goa",
+      "duration_days": 5,
+      "travellers": 5,
+      "budget_tier": "luxury",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "solo_short_break",
+      "query": "Plan a 2 day quick getaway from Delhi to Chandigarh for 1 person",
+      "origin": "Delhi",
+      "destination": "Chandigarh",
+      "duration_days": 2,
+      "travellers": 1,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q21",
+      "category": "tea_estates_himalaya",
+      "query": "Plan a 5 day trip from Kolkata to Darjeeling for 2 people in April",
+      "origin": "Kolkata",
+      "destination": "Darjeeling",
+      "duration_days": 5,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q22",
+      "category": "monastery_buddhist",
+      "query": "Plan a 5 day trip from Delhi to Dharamshala for 2 people in March",
+      "origin": "Delhi",
+      "destination": "Dharamshala",
+      "duration_days": 5,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing monthly climate normals for future trip"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q23",
+      "category": "high_altitude_leh",
+      "query": "Plan a 7 day adventure trip from Delhi to Leh for 2 people in July",
+      "origin": "Delhi",
+      "destination": "Leh",
+      "duration_days": 7,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q24",
+      "category": "wildlife_nature",
+      "query": "Plan a 4 day wildlife safari from Delhi to Corbett for 2 people in November",
+      "origin": "Delhi",
+      "destination": "Corbett",
+      "duration_days": 4,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 90,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 15,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [
+          "Missing header: ## Trip Summary",
+          "Missing header: ## Day-by-Day Itinerary"
+        ],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q25",
+      "category": "beach_monsoon_advisory",
+      "query": "Plan a 3 day trip from Bengaluru to Goa for 2 people in July",
+      "origin": "Bengaluru",
+      "destination": "Goa",
+      "duration_days": 3,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing monthly climate normals for future trip"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q26",
+      "category": "international_hub",
+      "query": "Plan a 5 day trip from Mumbai to Dubai for 2 people in January mid budget",
+      "origin": "Mumbai",
+      "destination": "Dubai",
+      "duration_days": 5,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q27",
+      "category": "international_hub",
+      "query": "Plan a 5 day trip from Delhi to Singapore for 2 people in September",
+      "origin": "Delhi",
+      "destination": "Singapore",
+      "duration_days": 5,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q28",
+      "category": "international_longhaul",
+      "query": "Plan a 6 day trip from Delhi to London for 2 people in June mid tier",
+      "origin": "Delhi",
+      "destination": "London",
+      "duration_days": 6,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q29",
+      "category": "budget_tier_edge_case",
+      "query": "Plan a 4 day trip from Hyderabad to Goa for 3 people with no budget specified",
+      "origin": "Hyderabad",
+      "destination": "Goa",
+      "duration_days": 4,
+      "travellers": 3,
+      "budget_tier": "mid",
+      "score": 100,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 25,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [],
+        "pacing": [],
+        "budget": []
+      }
+    },
+    {
+      "id": "Q30",
+      "category": "extended_cultural",
+      "query": "Plan a 6 day cultural trip from Delhi to Varanasi and Prayagraj for 2 people in December",
+      "origin": "Delhi",
+      "destination": "Varanasi",
+      "duration_days": 6,
+      "travellers": 2,
+      "budget_tier": "mid",
+      "score": 95,
+      "grade": "A",
+      "passed": true,
+      "dimension_scores": {
+        "grounding": 25,
+        "domain_intelligence": 20,
+        "itinerary_pacing": 25,
+        "budget_math": 25
+      },
+      "deductions": {
+        "grounding": [],
+        "domain": [
+          "Missing monthly climate normals for future trip"
+        ],
+        "pacing": [],
+        "budget": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "_meta": {
+    "as_of": "2026-10-31",
+    "source": "Indian Railways / IRCTC National Train Enquiry System (NTES)",
+    "note": "Curated scheduled express and semi-high-speed train services for key tourist gateways. Fares and live seat availability are available via IRCTC."
+  },
+  "services": [
+    {
+      "from": "NDLS",
+      "to": "CDG",
+      "trains": [
+        {"number": "22447", "name": "New Delhi - Amb Andaura Vande Bharat Express", "departs": "05:50", "arrives": "08:40", "minutes": 170, "days": "Daily except Fri"},
+        {"number": "12011", "name": "Kalka Shatabdi Express", "departs": "07:40", "arrives": "11:00", "minutes": 200, "days": "Daily"},
+        {"number": "12005", "name": "Kalka Shatabdi Express", "departs": "17:15", "arrives": "20:30", "minutes": 195, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "CDG",
+      "to": "NDLS",
+      "trains": [
+        {"number": "22448", "name": "Amb Andaura - New Delhi Vande Bharat Express", "departs": "15:20", "arrives": "18:20", "minutes": 180, "days": "Daily except Fri"},
+        {"number": "12012", "name": "Kalka Shatabdi Express", "departs": "18:23", "arrives": "21:55", "minutes": 212, "days": "Daily"},
+        {"number": "12006", "name": "Kalka Shatabdi Express", "departs": "06:53", "arrives": "10:15", "minutes": 202, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "KLK",
+      "trains": [
+        {"number": "12011", "name": "Kalka Shatabdi Express", "departs": "07:40", "arrives": "11:45", "minutes": 245, "days": "Daily"},
+        {"number": "12005", "name": "Kalka Shatabdi Express", "departs": "17:15", "arrives": "21:15", "minutes": 240, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "KLK",
+      "to": "NDLS",
+      "trains": [
+        {"number": "12006", "name": "Kalka Shatabdi Express", "departs": "06:15", "arrives": "10:15", "minutes": 240, "days": "Daily"},
+        {"number": "12012", "name": "Kalka Shatabdi Express", "departs": "17:45", "arrives": "21:55", "minutes": 250, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "HW",
+      "trains": [
+        {"number": "20835", "name": "Vande Bharat Express", "departs": "06:45", "arrives": "11:30", "minutes": 285, "days": "Daily except Thu"},
+        {"number": "12017", "name": "Dehradun Shatabdi Express", "departs": "06:45", "arrives": "11:33", "minutes": 288, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "HW",
+      "to": "NDLS",
+      "trains": [
+        {"number": "20836", "name": "Vande Bharat Express", "departs": "17:45", "arrives": "22:25", "minutes": 280, "days": "Daily except Thu"},
+        {"number": "12018", "name": "Dehradun Shatabdi Express", "departs": "18:12", "arrives": "22:50", "minutes": 278, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "DDN",
+      "trains": [
+        {"number": "22457", "name": "Anand Vihar - Dehradun Vande Bharat Express", "departs": "17:50", "arrives": "22:35", "minutes": 285, "days": "Daily except Wed"},
+        {"number": "12017", "name": "Dehradun Shatabdi Express", "departs": "06:45", "arrives": "12:55", "minutes": 370, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "DDN",
+      "to": "NDLS",
+      "trains": [
+        {"number": "22458", "name": "Dehradun - Anand Vihar Vande Bharat Express", "departs": "07:00", "arrives": "11:45", "minutes": 285, "days": "Daily except Wed"},
+        {"number": "12018", "name": "Dehradun Shatabdi Express", "departs": "17:00", "arrives": "22:50", "minutes": 350, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "AGC",
+      "trains": [
+        {"number": "12050", "name": "Gatimaan Express", "departs": "08:10", "arrives": "09:50", "minutes": 100, "days": "Daily except Fri"},
+        {"number": "20172", "name": "Vande Bharat Express", "departs": "14:40", "arrives": "16:15", "minutes": 95, "days": "Daily except Fri"},
+        {"number": "12002", "name": "Bhopal Shatabdi Express", "departs": "06:00", "arrives": "07:50", "minutes": 110, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "AGC",
+      "to": "NDLS",
+      "trains": [
+        {"number": "12049", "name": "Gatimaan Express", "departs": "17:45", "arrives": "19:30", "minutes": 105, "days": "Daily except Fri"},
+        {"number": "12001", "name": "Bhopal Shatabdi Express", "departs": "21:15", "arrives": "23:30", "minutes": 135, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "JP",
+      "trains": [
+        {"number": "20978", "name": "Ajmer Vande Bharat Express", "departs": "06:10", "arrives": "10:05", "minutes": 235, "days": "Daily except Wed"},
+        {"number": "12015", "name": "Ajmer Shatabdi Express", "departs": "06:10", "arrives": "10:40", "minutes": 270, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "JP",
+      "to": "NDLS",
+      "trains": [
+        {"number": "20977", "name": "Delhi Cantt Vande Bharat Express", "departs": "18:25", "arrives": "22:15", "minutes": 230, "days": "Daily except Wed"},
+        {"number": "12016", "name": "Ajmer Shatabdi Express", "departs": "17:50", "arrives": "22:30", "minutes": 280, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "BSB",
+      "trains": [
+        {"number": "22436", "name": "Varanasi Vande Bharat Express", "departs": "06:00", "arrives": "14:00", "minutes": 480, "days": "Daily except Thu"},
+        {"number": "22416", "name": "Varanasi Vande Bharat Express", "departs": "15:00", "arrives": "23:05", "minutes": 485, "days": "Daily except Tue"}
+      ]
+    },
+    {
+      "from": "BSB",
+      "to": "NDLS",
+      "trains": [
+        {"number": "22435", "name": "New Delhi Vande Bharat Express", "departs": "15:00", "arrives": "23:00", "minutes": 480, "days": "Daily except Thu"},
+        {"number": "22415", "name": "New Delhi Vande Bharat Express", "departs": "06:00", "arrives": "14:05", "minutes": 485, "days": "Daily except Tue"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "KGM",
+      "trains": [
+        {"number": "12040", "name": "Kathgodam Shatabdi Express", "departs": "06:20", "arrives": "11:40", "minutes": 320, "days": "Daily"},
+        {"number": "15013", "name": "Ranikhet Express", "departs": "22:05", "arrives": "05:05", "minutes": 420, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "KGM",
+      "to": "NDLS",
+      "trains": [
+        {"number": "12039", "name": "Kathgodam New Delhi Shatabdi Express", "departs": "15:35", "arrives": "20:50", "minutes": 315, "days": "Daily"},
+        {"number": "15014", "name": "Ranikhet Express", "departs": "20:35", "arrives": "03:55", "minutes": 440, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "PTK",
+      "trains": [
+        {"number": "22439", "name": "Shri Mata Vaishno Devi Katra Vande Bharat", "departs": "06:00", "arrives": "12:15", "minutes": 375, "days": "Daily except Tue"},
+        {"number": "12425", "name": "Jammu Rajdhani Express", "departs": "20:40", "arrives": "03:40", "minutes": 420, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "PTK",
+      "to": "NDLS",
+      "trains": [
+        {"number": "22440", "name": "Vande Bharat Express", "departs": "16:30", "arrives": "23:00", "minutes": 390, "days": "Daily except Tue"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "JAT",
+      "trains": [
+        {"number": "22439", "name": "Vande Bharat Express", "departs": "06:00", "arrives": "14:00", "minutes": 480, "days": "Daily except Tue"},
+        {"number": "12425", "name": "Jammu Rajdhani Express", "departs": "20:40", "arrives": "05:00", "minutes": 500, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "JAT",
+      "to": "NDLS",
+      "trains": [
+        {"number": "22440", "name": "Vande Bharat Express", "departs": "15:00", "arrives": "23:00", "minutes": 480, "days": "Daily except Tue"}
+      ]
+    },
+    {
+      "from": "CSMT",
+      "to": "MAO",
+      "trains": [
+        {"number": "22229", "name": "Madgaon Vande Bharat Express", "departs": "05:25", "arrives": "13:10", "minutes": 465, "days": "Mon, Wed, Fri"},
+        {"number": "12051", "name": "Madgaon Jan Shatabdi Express", "departs": "05:10", "arrives": "14:10", "minutes": 540, "days": "Daily"},
+        {"number": "10103", "name": "Mandovi Express", "departs": "07:10", "arrives": "19:10", "minutes": 720, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "MAO",
+      "to": "CSMT",
+      "trains": [
+        {"number": "22230", "name": "CSMT Vande Bharat Express", "departs": "14:40", "arrives": "22:25", "minutes": 465, "days": "Mon, Wed, Fri"},
+        {"number": "12052", "name": "Mumbai Jan Shatabdi Express", "departs": "15:05", "arrives": "23:55", "minutes": 530, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "HWH",
+      "to": "NJP",
+      "trains": [
+        {"number": "22301", "name": "New Jalpaiguri Vande Bharat Express", "departs": "05:55", "arrives": "13:25", "minutes": 450, "days": "Daily except Wed"},
+        {"number": "12041", "name": "New Jalpaiguri Shatabdi Express", "departs": "14:15", "arrives": "22:30", "minutes": 495, "days": "Daily except Sun"},
+        {"number": "12343", "name": "Darjeeling Mail", "departs": "22:05", "arrives": "08:00", "minutes": 595, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NJP",
+      "to": "HWH",
+      "trains": [
+        {"number": "22302", "name": "Howrah Vande Bharat Express", "departs": "15:00", "arrives": "22:35", "minutes": 455, "days": "Daily except Wed"},
+        {"number": "12042", "name": "Howrah Shatabdi Express", "departs": "05:30", "arrives": "13:45", "minutes": 495, "days": "Daily except Sun"}
+      ]
+    },
+    {
+      "from": "SBC",
+      "to": "MYS",
+      "trains": [
+        {"number": "20607", "name": "Chennai - Mysuru Vande Bharat Express", "departs": "10:20", "arrives": "12:20", "minutes": 120, "days": "Daily except Wed"},
+        {"number": "12007", "name": "Chennai - Mysuru Shatabdi Express", "departs": "10:45", "arrives": "13:00", "minutes": 135, "days": "Daily except Tue"},
+        {"number": "20660", "name": "Tipu Express", "departs": "11:30", "arrives": "14:00", "minutes": 150, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "MYS",
+      "to": "SBC",
+      "trains": [
+        {"number": "20608", "name": "Mysuru - Chennai Vande Bharat Express", "departs": "13:05", "arrives": "14:55", "minutes": 110, "days": "Daily except Wed"},
+        {"number": "12008", "name": "Mysuru - Chennai Shatabdi Express", "departs": "14:15", "arrives": "16:30", "minutes": 135, "days": "Daily except Tue"}
+      ]
+    },
+    {
+      "from": "MAS",
+      "to": "CBE",
+      "trains": [
+        {"number": "20643", "name": "Coimbatore Vande Bharat Express", "departs": "06:10", "arrives": "11:50", "minutes": 340, "days": "Daily except Wed"},
+        {"number": "12675", "name": "Kovai Express", "departs": "06:00", "arrives": "13:50", "minutes": 470, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "CBE",
+      "to": "MAS",
+      "trains": [
+        {"number": "20644", "name": "MGR Chennai Central Vande Bharat Express", "departs": "16:00", "arrives": "21:50", "minutes": 350, "days": "Daily except Wed"},
+        {"number": "12676", "name": "Kovai Express", "departs": "15:15", "arrives": "22:50", "minutes": 455, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "MAS",
+      "to": "MTP",
+      "trains": [
+        {"number": "12671", "name": "Nilgiri Superfast Express", "departs": "21:05", "arrives": "06:15", "minutes": 550, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "MTP",
+      "to": "MAS",
+      "trains": [
+        {"number": "12672", "name": "Nilgiri Superfast Express", "departs": "19:45", "arrives": "05:10", "minutes": 565, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "MAS",
+      "to": "KQN",
+      "trains": [
+        {"number": "12637", "name": "Pandian Express", "departs": "21:40", "arrives": "04:45", "minutes": 425, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "UDZ",
+      "trains": [
+        {"number": "20980", "name": "Udaipur City Vande Bharat Express", "departs": "06:10", "arrives": "14:35", "minutes": 505, "days": "Daily except Sun"},
+        {"number": "12981", "name": "Chetak Express", "departs": "20:40", "arrives": "07:50", "minutes": 670, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "UDZ",
+      "to": "NDLS",
+      "trains": [
+        {"number": "20979", "name": "Delhi Cantt Vande Bharat Express", "departs": "14:10", "arrives": "22:30", "minutes": 500, "days": "Daily except Sun"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "JSM",
+      "trains": [
+        {"number": "14087", "name": "Runicha Express", "departs": "08:55", "arrives": "02:40", "minutes": 1065, "days": "Daily"},
+        {"number": "14654", "name": "Delhi - Jaisalmer Express", "departs": "17:35", "arrives": "11:30", "minutes": 1075, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NGP",
+      "to": "NDLS",
+      "trains": [
+        {"number": "12437", "name": "Secunderabad - Hazrat Nizamuddin Rajdhani", "departs": "20:45", "arrives": "10:30", "minutes": 825, "days": "Wed"},
+        {"number": "20805", "name": "Andhra Pradesh Express", "departs": "22:15", "arrives": "13:50", "minutes": 935, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NDLS",
+      "to": "NGP",
+      "trains": [
+        {"number": "12438", "name": "Hazrat Nizamuddin - Secunderabad Rajdhani", "departs": "06:15", "arrives": "20:25", "minutes": 850, "days": "Sun"},
+        {"number": "20806", "name": "Andhra Pradesh Express", "departs": "20:00", "arrives": "10:55", "minutes": 895, "days": "Daily"}
+      ]
+    },
+    {
+      "from": "NGP",
+      "to": "CSMT",
+      "trains": [
+        {"number": "20826", "name": "Nagpur - Bilaspur Vande Bharat Express", "departs": "14:05", "arrives": "22:10", "minutes": 485, "days": "Daily except Sat"},
+        {"number": "12290", "name": "Nagpur - Mumbai CSMT Duronto Express", "departs": "20:40", "arrives": "08:05", "minutes": 685, "days": "Daily"}
+      ]
+    }
+  ]
+}

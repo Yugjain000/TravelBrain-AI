@@ -1,0 +1,394 @@
+{
+  "NAG": {
+    "name": "Dr. Babasaheb Ambedkar International Airport",
+    "city": "Nagpur",
+    "country": "IN",
+    "lat": 21.09,
+    "lon": 79.05
+  },
+  "DEL": {
+    "name": "Indira Gandhi International Airport",
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.56,
+    "lon": 77.1
+  },
+  "BOM": {
+    "name": "Chhatrapati Shivaji Maharaj International Airport",
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.09,
+    "lon": 72.87
+  },
+  "BLR": {
+    "name": "Kempegowda International Airport",
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 13.2,
+    "lon": 77.71
+  },
+  "HYD": {
+    "name": "Rajiv Gandhi International Airport",
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.24,
+    "lon": 78.43
+  },
+  "MAA": {
+    "name": "Chennai International Airport",
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 12.99,
+    "lon": 80.17
+  },
+  "CCU": {
+    "name": "Netaji Subhas Chandra Bose International Airport",
+    "city": "Kolkata",
+    "country": "IN",
+    "lat": 22.65,
+    "lon": 88.45
+  },
+  "PNQ": {
+    "name": "Pune Airport",
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.58,
+    "lon": 73.92
+  },
+  "GOI": {
+    "name": "Goa International Airport",
+    "city": "Goa",
+    "country": "IN",
+    "lat": 15.38,
+    "lon": 73.83
+  },
+  "AMD": {
+    "name": "Sardar Vallabhbhai Patel International Airport",
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.07,
+    "lon": 72.63
+  },
+  "JAI": {
+    "name": "Jaipur International Airport",
+    "city": "Jaipur",
+    "country": "IN",
+    "lat": 26.82,
+    "lon": 75.81
+  },
+  "COK": {
+    "name": "Cochin International Airport",
+    "city": "Kochi",
+    "country": "IN",
+    "lat": 10.15,
+    "lon": 76.4
+  },
+  "LKO": {
+    "name": "Chaudhary Charan Singh International Airport",
+    "city": "Lucknow",
+    "country": "IN",
+    "lat": 26.76,
+    "lon": 80.88
+  },
+  "LHR": {
+    "name": "Heathrow Airport",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.47,
+    "lon": -0.45
+  },
+  "LGW": {
+    "name": "Gatwick Airport",
+    "city": "London",
+    "country": "GB",
+    "lat": 51.15,
+    "lon": -0.18
+  },
+  "CDG": {
+    "name": "Charles de Gaulle Airport",
+    "city": "Paris",
+    "country": "FR",
+    "lat": 49.01,
+    "lon": 2.55
+  },
+  "ORY": {
+    "name": "Orly Airport",
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.72,
+    "lon": 2.38
+  },
+  "FCO": {
+    "name": "Leonardo da Vinci-Fiumicino Airport",
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.8,
+    "lon": 12.25
+  },
+  "FLR": {
+    "name": "Florence Airport",
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.81,
+    "lon": 11.2
+  },
+  "VCE": {
+    "name": "Marco Polo Airport",
+    "city": "Venice",
+    "country": "IT",
+    "lat": 45.51,
+    "lon": 12.35
+  },
+  "JFK": {
+    "name": "John F. Kennedy International Airport",
+    "city": "New York",
+    "country": "US",
+    "lat": 40.64,
+    "lon": -73.78
+  },
+  "EWR": {
+    "name": "Newark Liberty International Airport",
+    "city": "New York",
+    "country": "US",
+    "lat": 40.69,
+    "lon": -74.17
+  },
+  "LAX": {
+    "name": "Los Angeles International Airport",
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 33.94,
+    "lon": -118.41
+  },
+  "SFO": {
+    "name": "San Francisco International Airport",
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.62,
+    "lon": -122.38
+  },
+  "DXB": {
+    "name": "Dubai International Airport",
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.25,
+    "lon": 55.36
+  },
+  "SIN": {
+    "name": "Changi Airport",
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.36,
+    "lon": 103.99
+  },
+  "BKK": {
+    "name": "Suvarnabhumi Airport",
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.69,
+    "lon": 100.75
+  },
+  "HND": {
+    "name": "Haneda Airport",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.55,
+    "lon": 139.78
+  },
+  "NRT": {
+    "name": "Narita International Airport",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.77,
+    "lon": 140.39
+  },
+  "SYD": {
+    "name": "Sydney Kingsford Smith Airport",
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.94,
+    "lon": 151.18
+  },
+  "AMS": {
+    "name": "Schiphol Airport",
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.31,
+    "lon": 4.76
+  },
+  "FRA": {
+    "name": "Frankfurt Airport",
+    "city": "Frankfurt",
+    "country": "DE",
+    "lat": 50.03,
+    "lon": 8.57
+  },
+  "MUC": {
+    "name": "Munich Airport",
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.35,
+    "lon": 11.79
+  },
+  "MAD": {
+    "name": "Adolfo Suarez Madrid-Barajas Airport",
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.47,
+    "lon": -3.56
+  },
+  "BCN": {
+    "name": "Barcelona-El Prat Airport",
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.3,
+    "lon": 2.08
+  },
+  "IST": {
+    "name": "Istanbul Airport",
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.28,
+    "lon": 28.75
+  },
+  "ZRH": {
+    "name": "Zurich Airport",
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.46,
+    "lon": 8.55
+  },
+  "DOH": {
+    "name": "Hamad International Airport",
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.27,
+    "lon": 51.61
+  },
+  "KUL": {
+    "name": "Kuala Lumpur International Airport",
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 2.75,
+    "lon": 101.71
+  },
+  "HKG": {
+    "name": "Hong Kong International Airport",
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.31,
+    "lon": 113.91
+  },
+  "KUU": {
+    "name": "Kullu-Manali Airport (Bhuntar)",
+    "city": "Kullu",
+    "country": "IN",
+    "lat": 31.88,
+    "lon": 77.15
+  },
+  "IXB": {
+    "name": "Bagdogra Airport",
+    "city": "Siliguri",
+    "country": "IN",
+    "lat": 26.68,
+    "lon": 88.33
+  },
+  "SXR": {
+    "name": "Srinagar International Airport",
+    "city": "Srinagar",
+    "country": "IN",
+    "lat": 33.99,
+    "lon": 74.77
+  },
+  "SLV": {
+    "name": "Shimla Airport (Jubbarhatti)",
+    "city": "Shimla",
+    "country": "IN",
+    "lat": 31.08,
+    "lon": 77.07
+  },
+  "IXC": {
+    "name": "Chandigarh International Airport",
+    "city": "Chandigarh",
+    "country": "IN",
+    "lat": 30.67,
+    "lon": 76.79
+  },
+  "DHM": {
+    "name": "Kangra Airport (Gaggal)",
+    "city": "Dharamshala",
+    "country": "IN",
+    "lat": 32.17,
+    "lon": 76.26
+  },
+  "DED": {
+    "name": "Jolly Grant Airport",
+    "city": "Dehradun",
+    "country": "IN",
+    "lat": 30.19,
+    "lon": 78.18
+  },
+  "PYG": {
+    "name": "Pakyong Airport",
+    "city": "Pakyong",
+    "country": "IN",
+    "lat": 27.23,
+    "lon": 88.59
+  },
+  "IXL": {
+    "name": "Kushok Bakula Rimpochee Airport",
+    "city": "Leh",
+    "country": "IN",
+    "lat": 34.14,
+    "lon": 77.55
+  },
+  "VNS": {
+    "name": "Lal Bahadur Shastri International Airport",
+    "city": "Varanasi",
+    "country": "IN",
+    "lat": 25.45,
+    "lon": 82.86
+  },
+  "UDR": {
+    "name": "Maharana Pratap Airport",
+    "city": "Udaipur",
+    "country": "IN",
+    "lat": 24.62,
+    "lon": 73.9
+  },
+  "CJB": {
+    "name": "Coimbatore International Airport",
+    "city": "Coimbatore",
+    "country": "IN",
+    "lat": 11.03,
+    "lon": 77.04
+  },
+  "IXM": {
+    "name": "Madurai Airport",
+    "city": "Madurai",
+    "country": "IN",
+    "lat": 9.83,
+    "lon": 78.09
+  },
+  "MYQ": {
+    "name": "Mysore Airport",
+    "city": "Mysore",
+    "country": "IN",
+    "lat": 12.31,
+    "lon": 76.65
+  },
+  "JDH": {
+    "name": "Jodhpur Airport",
+    "city": "Jodhpur",
+    "country": "IN",
+    "lat": 26.25,
+    "lon": 73.05
+  },
+  "JSA": {
+    "name": "Jaisalmer Airport",
+    "city": "Jaisalmer",
+    "country": "IN",
+    "lat": 26.89,
+    "lon": 70.86
+  }
+}

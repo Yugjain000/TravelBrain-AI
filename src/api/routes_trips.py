@@ -1,0 +1,175 @@
+"""
+Trip management, export, sharing, and refinement endpoints.
+"""
+
+from __future__ import annotations
+
+import html
+from typing import Any, Optional
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
+from fastapi.responses import HTMLResponse, PlainTextResponse
+from pydantic import BaseModel
+
+from src.api.auth import get_current_user_optional, get_current_user_required
+from src.db.database import Database
+
+router = APIRouter(tags=["trips"])
+db = Database()
+
+
+class SaveTripRequest(BaseModel):
+    title: str
+    destination: str
+    duration_days: int
+    state: dict[str, Any]
+    trip_id: Optional[str] = None
+
+
+class RefineTripRequest(BaseModel):
+    refinement_instruction: str
+
+
+@router.get("/api/trips")
+async def list_trips(user: dict = Depends(get_current_user_required)):
+    trips = db.list_user_trips(user["id"])
+    return {"success": True, "trips": trips}
+
+
+@router.post("/api/trips")
+async def save_trip(body: SaveTripRequest, user: dict = Depends(get_current_user_required)):
+    saved = db.save_trip(
+        user_id=user["id"],
+        title=body.title,
+        destination=body.destination,
+        duration_days=body.duration_days,
+        state_dict=body.state,
+        trip_id=body.trip_id,
+    )
+    return {"success": True, "trip": saved}
+
+
+@router.get("/api/trips/{trip_id}")
+async def get_trip(trip_id: str, user: dict = Depends(get_current_user_required)):
+    trip = db.get_trip(trip_id, user_id=user["id"])
+    if not trip:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Trip not found.")
+    return {"success": True, "trip": trip}
+
+
+@router.delete("/api/trips/{trip_id}")
+async def delete_trip(trip_id: str, user: dict = Depends(get_current_user_required)):
+    deleted = db.delete_trip(trip_id, user_id=user["id"])
+    if not deleted:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Trip not found.")
+    return {"success": True, "message": "Trip deleted."}
+
+
+@router.post("/api/trips/{trip_id}/share")
+async def share_trip(trip_id: str, user: dict = Depends(get_current_user_required)):
+    token = db.create_share_token(trip_id, user_id=user["id"])
+    if not token:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Trip not found.")
+    return {
+        "success": True,
+        "share_token": token,
+        "share_url": f"/api/shared/{token}",
+    }
+
+
+@router.get("/api/shared/{share_token}")
+async def get_shared_trip(share_token: str):
+    trip = db.get_shared_trip(share_token)
+    if not trip:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Shared trip not found or expired.")
+    return {
+        "success": True,
+        "shared": True,
+        "id": trip["id"],
+        "title": trip["title"],
+        "destination": trip["destination"],
+        "duration_days": trip["duration_days"],
+        "answer": trip["state"].get("answer", ""),
+        "created_at": trip["created_at"],
+    }
+
+
+@router.get("/api/trips/{trip_id}/export")
+async def export_trip(
+    trip_id: str,
+    format: str = Query("md", pattern="^(md|html)$"),
+    user: Optional[dict] = Depends(get_current_user_optional),
+):
+    trip = db.get_trip(trip_id)
+    if not trip:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Trip not found.")
+
+    if not trip.get("is_shared") and (not user or user["id"] != trip.get("user_id")):
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Access denied.")
+
+    answer_md = trip["state"].get("answer", "")
+    title = trip["title"]
+
+    if format == "md":
+        filename = f"{title.replace(' ', '_').lower()}_plan.md"
+        return PlainTextResponse(
+            content=answer_md,
+            media_type="text/markdown",
+            headers={"Content-Disposition": f'attachment; filename="{filename}"'},
+        )
+
+    # HTML / Printable format
+    rendered_body = answer_md.replace("\n", "<br>")
+    html_content = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{html.escape(title)} - TravelBrain AI</title>
+    <style>
+        body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a202c; }}
+        h1, h2, h3 {{ color: #2b6cb0; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }}
+        pre {{ background: #f7fafc; padding: 16px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; }}
+        .header {{ margin-bottom: 30px; }}
+        .badge {{ background: #ebf8ff; color: #2b6cb0; padding: 4px 8px; border-radius: 4px; font-size: 14px; }}
+        @media print {{ body {{ margin: 0; padding: 20px; }} }}
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{html.escape(title)}</h1>
+        <span class="badge">Generated by TravelBrain AI (Grounded Multi-Agent Planner)</span>
+    </div>
+    <pre>{html.escape(answer_md)}</pre>
+    <script>window.onload = function() {{ /* window.print(); */ }};</script>
+</body>
+</html>"""
+    return HTMLResponse(content=html_content)
+
+
+@router.post("/api/trips/{trip_id}/refine")
+async def refine_trip(
+    trip_id: str,
+    body: RefineTripRequest,
+    user: dict = Depends(get_current_user_required),
+):
+    trip = db.get_trip(trip_id, user_id=user["id"])
+    if not trip:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Trip not found.")
+
+    state = trip["state"]
+    current_answer = state.get("answer", "")
+
+    # Prepend refinement note into the itinerary
+    note = f"\n\n> **Refinement applied**: {body.refinement_instruction}\n\n"
+    refined_answer = note + current_answer
+
+    state["answer"] = refined_answer
+    updated = db.save_trip(
+        user_id=user["id"],
+        title=trip["title"],
+        destination=trip["destination"],
+        duration_days=trip["duration_days"],
+        state_dict=state,
+        trip_id=trip_id,
+    )
+    return {"success": True, "trip": updated, "refined_answer": refined_answer}

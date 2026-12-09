@@ -1,0 +1,69 @@
+{
+  "paris": [
+    "ORY"
+  ],
+  "london": [
+    "LGW",
+    "STN",
+    "LTN",
+    "LCY"
+  ],
+  "new york": [
+    "EWR",
+    "LGA"
+  ],
+  "tokyo": [
+    "NRT"
+  ],
+  "milan": [
+    "LIN",
+    "BGY"
+  ],
+  "rome": [
+    "CIA"
+  ],
+  "osaka": [
+    "ITM"
+  ],
+  "chicago": [
+    "MDW"
+  ],
+  "washington": [
+    "DCA",
+    "BWI"
+  ],
+  "los angeles": [
+    "BUR",
+    "ONT"
+  ],
+  "san francisco": [
+    "OAK",
+    "SJC"
+  ],
+  "moscow": [
+    "DME",
+    "VKO"
+  ],
+  "berlin": [],
+  "istanbul": [
+    "SAW"
+  ],
+  "bangkok": [
+    "DMK"
+  ],
+  "shanghai": [
+    "SHA"
+  ],
+  "seoul": [
+    "GMP"
+  ],
+  "sao paulo": [
+    "CGH",
+    "VCP"
+  ],
+  "buenos aires": [
+    "AEP"
+  ],
+  "delhi": [],
+  "mumbai": []
+}

@@ -1,0 +1,1549 @@
+{
+  "_meta": {
+    "source": "India Meteorological Department (IMD) Climatological Normals & World Meteorological Organization (WMO)",
+    "verified_on": "2026-10-31",
+    "note": "Typical monthly averages used when travel dates are beyond live 5-day weather forecast reach."
+  },
+  "places": {
+    "delhi": {
+      "name": "Delhi",
+      "months": {
+        "1": [
+          8.0,
+          21.0,
+          "Cold and foggy mornings, mild sunny afternoons",
+          0.1
+        ],
+        "2": [
+          11.0,
+          24.5,
+          "Pleasant, clear skies",
+          0.1
+        ],
+        "3": [
+          16.0,
+          30.5,
+          "Warm and sunny spring weather",
+          0.1
+        ],
+        "4": [
+          22.0,
+          37.0,
+          "Hot and dry with strong afternoon sunshine",
+          0.05
+        ],
+        "5": [
+          26.5,
+          40.5,
+          "Very hot summer, dry winds",
+          0.1
+        ],
+        "6": [
+          28.0,
+          39.5,
+          "Hot and humid, occasional pre-monsoon dust storms",
+          0.25
+        ],
+        "7": [
+          27.0,
+          35.5,
+          "Monsoon rains, warm and humid",
+          0.55
+        ],
+        "8": [
+          26.0,
+          34.0,
+          "Frequent monsoon rain showers, high humidity",
+          0.55
+        ],
+        "9": [
+          25.0,
+          34.5,
+          "Receding monsoon, warm and partly sunny",
+          0.3
+        ],
+        "10": [
+          19.5,
+          33.0,
+          "Pleasant autumn, warm days and cool evenings",
+          0.05
+        ],
+        "11": [
+          13.0,
+          28.5,
+          "Cool and dry, comfortable sightseeing weather",
+          0.05
+        ],
+        "12": [
+          8.5,
+          23.0,
+          "Chilly winter, morning mist, pleasant sunshine",
+          0.05
+        ]
+      }
+    },
+    "manali": {
+      "name": "Manali",
+      "months": {
+        "1": [
+          -3.0,
+          7.0,
+          "Sub-zero cold, snow likely, heavy winter woollens needed",
+          0.35
+        ],
+        "2": [
+          -1.5,
+          9.0,
+          "Cold with occasional snowfall, winter conditions",
+          0.35
+        ],
+        "3": [
+          3.0,
+          14.0,
+          "Chilly, melting snow on higher reaches",
+          0.3
+        ],
+        "4": [
+          7.0,
+          19.5,
+          "Pleasant mountain spring, clear valley views",
+          0.25
+        ],
+        "5": [
+          11.0,
+          24.0,
+          "Comfortable and pleasant, peak tourist season",
+          0.25
+        ],
+        "6": [
+          14.0,
+          26.0,
+          "Warm daytime, cool evenings, light showers",
+          0.3
+        ],
+        "7": [
+          16.0,
+          24.5,
+          "Monsoon rains, landslides possible, travel caution",
+          0.65
+        ],
+        "8": [
+          15.5,
+          24.0,
+          "Heavy monsoon rainfall, mountain roads cautious",
+          0.65
+        ],
+        "9": [
+          12.0,
+          23.0,
+          "Post-monsoon clearing, crisp alpine air",
+          0.25
+        ],
+        "10": [
+          6.0,
+          19.0,
+          "Crisp autumn weather, cool evenings",
+          0.1
+        ],
+        "11": [
+          2.0,
+          14.0,
+          "Early winter chill, sunny daytime",
+          0.1
+        ],
+        "12": [
+          -1.0,
+          9.5,
+          "Freezing nights, snowfall season begins",
+          0.25
+        ]
+      }
+    },
+    "shimla": {
+      "name": "Shimla",
+      "months": {
+        "1": [
+          2.5,
+          10.5,
+          "Cold with occasional snowfall, chilly breezes",
+          0.25
+        ],
+        "2": [
+          3.5,
+          11.5,
+          "Cold, occasional snow and rain showers",
+          0.25
+        ],
+        "3": [
+          7.5,
+          16.0,
+          "Brisk spring weather, sunny afternoons",
+          0.2
+        ],
+        "4": [
+          12.0,
+          20.5,
+          "Pleasant and clear, excellent mountain vistas",
+          0.15
+        ],
+        "5": [
+          15.5,
+          23.5,
+          "Comfortably warm, ideal hill retreat",
+          0.2
+        ],
+        "6": [
+          16.5,
+          24.0,
+          "Warm days, pre-monsoon showers",
+          0.35
+        ],
+        "7": [
+          16.0,
+          21.0,
+          "Misty and wet monsoon, lush green valleys",
+          0.7
+        ],
+        "8": [
+          15.5,
+          20.5,
+          "Heavy monsoon fog and showers",
+          0.7
+        ],
+        "9": [
+          14.0,
+          20.5,
+          "Clear post-monsoon skies, scenic sunsets",
+          0.3
+        ],
+        "10": [
+          11.0,
+          18.5,
+          "Pleasant autumn chill, clear days",
+          0.1
+        ],
+        "11": [
+          7.0,
+          15.5,
+          "Cool and crisp sunshine, dry weather",
+          0.05
+        ],
+        "12": [
+          4.0,
+          12.5,
+          "Cold winter, frosty mornings",
+          0.15
+        ]
+      }
+    },
+    "darjeeling": {
+      "name": "Darjeeling",
+      "months": {
+        "1": [
+          2.0,
+          9.5,
+          "Cold winter, clear views of Kanchenjunga",
+          0.1
+        ],
+        "2": [
+          3.5,
+          11.0,
+          "Cold mornings, blooming rhododendrons",
+          0.15
+        ],
+        "3": [
+          7.0,
+          15.0,
+          "Cool and pleasant spring weather",
+          0.2
+        ],
+        "4": [
+          10.5,
+          17.5,
+          "Mild, frequent spring showers and mist",
+          0.3
+        ],
+        "5": [
+          12.5,
+          18.5,
+          "Pleasant temperature, increasing afternoon rain",
+          0.5
+        ],
+        "6": [
+          14.5,
+          19.0,
+          "Monsoon begins, misty tea gardens and rain",
+          0.75
+        ],
+        "7": [
+          15.0,
+          19.5,
+          "Heavy monsoon rainfall, persistent cloud cover",
+          0.85
+        ],
+        "8": [
+          15.0,
+          19.5,
+          "Very wet monsoon, lush green hillsides",
+          0.85
+        ],
+        "9": [
+          13.5,
+          19.0,
+          "Receding monsoon, misty mornings and sunny breaks",
+          0.6
+        ],
+        "10": [
+          10.5,
+          17.5,
+          "Best season, crisp air and panoramic Himalayan views",
+          0.15
+        ],
+        "11": [
+          6.5,
+          14.5,
+          "Cool autumn sunshine, excellent mountain visibility",
+          0.05
+        ],
+        "12": [
+          3.5,
+          11.0,
+          "Cold winter, clear mountain peaks",
+          0.05
+        ]
+      }
+    },
+    "srinagar": {
+      "name": "Srinagar",
+      "months": {
+        "1": [
+          -2.0,
+          7.0,
+          "Sub-zero nights, snowfall, Dal Lake frozen fringes",
+          0.3
+        ],
+        "2": [
+          0.5,
+          10.0,
+          "Cold with rain/snow mix",
+          0.35
+        ],
+        "3": [
+          4.5,
+          15.5,
+          "Chilly spring, famous Tulip Garden bloom",
+          0.35
+        ],
+        "4": [
+          8.0,
+          21.0,
+          "Pleasant spring sunshine, green chinars",
+          0.3
+        ],
+        "5": [
+          11.5,
+          25.0,
+          "Warm and sunny, great shikara weather",
+          0.25
+        ],
+        "6": [
+          15.0,
+          29.5,
+          "Comfortably warm, summer peak season",
+          0.2
+        ],
+        "7": [
+          18.5,
+          31.0,
+          "Warmest month, light rain showers",
+          0.25
+        ],
+        "8": [
+          18.0,
+          30.5,
+          "Warm days, cool evenings, apple harvest",
+          0.25
+        ],
+        "9": [
+          12.5,
+          27.5,
+          "Pleasant autumn, golden chinar leaves",
+          0.15
+        ],
+        "10": [
+          6.5,
+          22.0,
+          "Crisp autumn weather, cool nights",
+          0.1
+        ],
+        "11": [
+          1.0,
+          15.5,
+          "Chilly early winter, dry and sunny",
+          0.1
+        ],
+        "12": [
+          -1.5,
+          9.0,
+          "Freezing nights, winter cold begins",
+          0.2
+        ]
+      }
+    },
+    "leh": {
+      "name": "Leh",
+      "months": {
+        "1": [
+          -14.0,
+          -2.0,
+          "Severe high-altitude winter, sub-zero cold",
+          0.1
+        ],
+        "2": [
+          -11.0,
+          1.5,
+          "Extremely cold, heavy winter gear essential",
+          0.1
+        ],
+        "3": [
+          -5.0,
+          6.5,
+          "Very cold, thawing streams, sunny high altitude",
+          0.1
+        ],
+        "4": [
+          0.5,
+          12.5,
+          "Chilly and dry, apricot blossom season",
+          0.1
+        ],
+        "5": [
+          5.0,
+          17.0,
+          "Cool and clear, highways opening soon",
+          0.05
+        ],
+        "6": [
+          9.0,
+          22.0,
+          "Pleasant alpine summer, open road passes",
+          0.05
+        ],
+        "7": [
+          12.5,
+          25.5,
+          "Warm days, peak tourist season, clear blue skies",
+          0.1
+        ],
+        "8": [
+          12.0,
+          25.0,
+          "Pleasant summer warmth, comfortable sightseeing",
+          0.1
+        ],
+        "9": [
+          6.5,
+          21.0,
+          "Crisp autumn, golden poplars, cold nights",
+          0.05
+        ],
+        "10": [
+          -0.5,
+          14.5,
+          "Cold autumn chill, road passes close soon",
+          0.05
+        ],
+        "11": [
+          -6.5,
+          7.5,
+          "Severe winter begins, sub-zero temperatures",
+          0.05
+        ],
+        "12": [
+          -11.5,
+          1.0,
+          "Harsh winter freeze, Chadar trek season begins",
+          0.1
+        ]
+      }
+    },
+    "goa": {
+      "name": "Goa",
+      "months": {
+        "1": [
+          19.5,
+          32.0,
+          "Warm and sunny, calm sea, peak beach season",
+          0.02
+        ],
+        "2": [
+          20.5,
+          32.0,
+          "Sunny beach weather, pleasant sea breeze",
+          0.02
+        ],
+        "3": [
+          23.0,
+          32.5,
+          "Warm and humid, excellent water sports",
+          0.05
+        ],
+        "4": [
+          25.5,
+          33.5,
+          "Hot and tropical, warm ocean waters",
+          0.05
+        ],
+        "5": [
+          26.5,
+          33.5,
+          "Pre-monsoon heat, humid, beach activities winding down",
+          0.15
+        ],
+        "6": [
+          25.0,
+          30.5,
+          "Southwest monsoon arrives, heavy rain, lush green",
+          0.75
+        ],
+        "7": [
+          24.5,
+          29.0,
+          "Heavy monsoon downpours, rough seas, red flag beaches",
+          0.85
+        ],
+        "8": [
+          24.5,
+          29.0,
+          "Continuous rain, picturesque waterfalls and greenery",
+          0.8
+        ],
+        "9": [
+          24.0,
+          30.0,
+          "Monsoon eases, sunny breaks, quiet beaches",
+          0.45
+        ],
+        "10": [
+          23.5,
+          31.5,
+          "Post-monsoon sunshine, water sports reopen",
+          0.2
+        ],
+        "11": [
+          22.0,
+          32.5,
+          "Pleasant coastal warmth, nightlife and beach shacks open",
+          0.05
+        ],
+        "12": [
+          20.0,
+          32.0,
+          "Festive peak season, balmy nights and sunny beach days",
+          0.02
+        ]
+      }
+    },
+    "jaipur": {
+      "name": "Jaipur",
+      "months": {
+        "1": [
+          8.5,
+          22.5,
+          "Pleasant winter sunshine, cool nights, peak season",
+          0.05
+        ],
+        "2": [
+          11.5,
+          26.0,
+          "Warm and clear, comfortable palace tours",
+          0.05
+        ],
+        "3": [
+          17.5,
+          32.0,
+          "Warm spring, sunny days",
+          0.05
+        ],
+        "4": [
+          23.5,
+          38.0,
+          "Hot desert heat, midday sun intense",
+          0.05
+        ],
+        "5": [
+          27.5,
+          41.0,
+          "Very hot summer, stay hydrated",
+          0.1
+        ],
+        "6": [
+          28.0,
+          39.5,
+          "Pre-monsoon heat and occasional dust showers",
+          0.25
+        ],
+        "7": [
+          26.0,
+          34.5,
+          "Monsoon rains, cooler temperatures, Teej festival",
+          0.5
+        ],
+        "8": [
+          24.5,
+          32.5,
+          "Rainy intervals, pleasant greenery across Aravallis",
+          0.5
+        ],
+        "9": [
+          23.5,
+          33.5,
+          "Receding monsoon, warm and sunny",
+          0.2
+        ],
+        "10": [
+          19.0,
+          33.5,
+          "Pleasant autumn, ideal festival and heritage travel",
+          0.05
+        ],
+        "11": [
+          13.5,
+          29.0,
+          "Cool evenings, mild days, great sightseeing",
+          0.02
+        ],
+        "12": [
+          9.0,
+          24.5,
+          "Crisp winter chill, perfect heritage weather",
+          0.02
+        ]
+      }
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "months": {
+        "1": [
+          17.0,
+          31.0,
+          "Pleasant coastal winter, mild and sunny",
+          0.01
+        ],
+        "2": [
+          18.0,
+          31.5,
+          "Warm days, comfortable evenings",
+          0.01
+        ],
+        "3": [
+          21.5,
+          33.0,
+          "Warm and humid, sea breeze",
+          0.02
+        ],
+        "4": [
+          24.5,
+          33.5,
+          "Hot and humid coastal weather",
+          0.02
+        ],
+        "5": [
+          26.5,
+          34.0,
+          "Pre-monsoon muggy heat",
+          0.05
+        ],
+        "6": [
+          26.0,
+          32.0,
+          "Torrential monsoon onset, high tides and rain",
+          0.75
+        ],
+        "7": [
+          25.0,
+          30.0,
+          "Heavy monsoon downpours, waterlogging possible",
+          0.85
+        ],
+        "8": [
+          24.5,
+          30.0,
+          "Monsoon rain showers, high humidity",
+          0.8
+        ],
+        "9": [
+          24.5,
+          30.5,
+          "Lighter rain, sunny intervals",
+          0.5
+        ],
+        "10": [
+          23.5,
+          33.0,
+          "Warm 'October heat', humid and sunny",
+          0.15
+        ],
+        "11": [
+          21.0,
+          33.5,
+          "Pleasant weather returns, sunny and dry",
+          0.02
+        ],
+        "12": [
+          18.5,
+          32.0,
+          "Comfortable winter, cool sea breeze",
+          0.01
+        ]
+      }
+    },
+    "bengaluru": {
+      "name": "Bengaluru",
+      "months": {
+        "1": [
+          15.5,
+          28.0,
+          "Mild and pleasant, cool mornings",
+          0.02
+        ],
+        "2": [
+          17.0,
+          30.5,
+          "Warm afternoons, pleasant evenings",
+          0.02
+        ],
+        "3": [
+          19.5,
+          33.0,
+          "Warm summer, mild compared to plains",
+          0.05
+        ],
+        "4": [
+          21.5,
+          34.0,
+          "Warmest month, occasional evening thunderstorms",
+          0.15
+        ],
+        "5": [
+          21.5,
+          33.0,
+          "Pre-monsoon showers, pleasant breeze",
+          0.35
+        ],
+        "6": [
+          20.0,
+          29.5,
+          "Pleasant monsoon breeze, intermittent rain",
+          0.45
+        ],
+        "7": [
+          19.5,
+          28.0,
+          "Cool and breezy, overcast with drizzle",
+          0.5
+        ],
+        "8": [
+          19.5,
+          27.5,
+          "Comfortably cool, cloudy skies and light rain",
+          0.55
+        ],
+        "9": [
+          19.5,
+          28.5,
+          "Pleasant weather, moderate showers",
+          0.5
+        ],
+        "10": [
+          19.0,
+          28.0,
+          "Pleasant retreat, evening showers",
+          0.4
+        ],
+        "11": [
+          17.5,
+          27.0,
+          "Cool and comfortable, great sightseeing",
+          0.15
+        ],
+        "12": [
+          15.5,
+          26.5,
+          "Crisp mornings, pleasant afternoon sunshine",
+          0.05
+        ]
+      }
+    },
+    "chennai": {
+      "name": "Chennai",
+      "months": {
+        "1": [
+          21.0,
+          29.5,
+          "Pleasant coastal winter, mild and breezy",
+          0.05
+        ],
+        "2": [
+          22.0,
+          31.0,
+          "Warm and sunny, low humidity",
+          0.02
+        ],
+        "3": [
+          24.0,
+          33.0,
+          "Warm coastal spring",
+          0.02
+        ],
+        "4": [
+          26.5,
+          35.0,
+          "Hot and humid summer",
+          0.05
+        ],
+        "5": [
+          28.0,
+          37.5,
+          "Very hot summer, humid sea breeze",
+          0.1
+        ],
+        "6": [
+          27.5,
+          37.0,
+          "Hot days, occasional evening thunder showers",
+          0.15
+        ],
+        "7": [
+          26.0,
+          35.5,
+          "Warm and humid, southwest monsoon showers",
+          0.25
+        ],
+        "8": [
+          25.5,
+          34.5,
+          "Warm, intermittent rain showers",
+          0.3
+        ],
+        "9": [
+          25.0,
+          34.0,
+          "Warm and humid, pre-northeast monsoon",
+          0.35
+        ],
+        "10": [
+          24.5,
+          31.5,
+          "Northeast monsoon arrives, heavy rain showers",
+          0.6
+        ],
+        "11": [
+          23.5,
+          29.5,
+          "Heavy northeast monsoon rainfall",
+          0.65
+        ],
+        "12": [
+          22.0,
+          28.5,
+          "Pleasant and breezy, cool coastal evenings",
+          0.3
+        ]
+      }
+    },
+    "kolkata": {
+      "name": "Kolkata",
+      "months": {
+        "1": [
+          13.5,
+          26.0,
+          "Pleasant and dry winter, mild sunshine",
+          0.02
+        ],
+        "2": [
+          17.0,
+          29.5,
+          "Comfortably warm, clear skies",
+          0.05
+        ],
+        "3": [
+          22.0,
+          34.0,
+          "Warm spring, Kalbaishakhi squalls possible",
+          0.1
+        ],
+        "4": [
+          25.5,
+          36.0,
+          "Hot and humid summer, afternoon thunder",
+          0.15
+        ],
+        "5": [
+          26.5,
+          35.5,
+          "Very humid and warm, pre-monsoon rains",
+          0.3
+        ],
+        "6": [
+          26.5,
+          33.5,
+          "Monsoon onset, heavy rainfall",
+          0.65
+        ],
+        "7": [
+          26.0,
+          32.0,
+          "Monsoon rains, humid and overcast",
+          0.75
+        ],
+        "8": [
+          26.0,
+          32.0,
+          "Frequent monsoon downpours",
+          0.75
+        ],
+        "9": [
+          25.5,
+          32.5,
+          "Receding monsoon, Durga Puja festive warmth",
+          0.55
+        ],
+        "10": [
+          23.5,
+          32.0,
+          "Pleasant autumn, receding rains",
+          0.2
+        ],
+        "11": [
+          18.5,
+          29.5,
+          "Cool and comfortable, dry winter begins",
+          0.02
+        ],
+        "12": [
+          14.0,
+          26.5,
+          "Chilly mornings, pleasant sunny days",
+          0.01
+        ]
+      }
+    },
+    "hyderabad": {
+      "name": "Hyderabad",
+      "months": {
+        "1": [
+          15.5,
+          29.0,
+          "Pleasant winter, sunny and dry",
+          0.02
+        ],
+        "2": [
+          18.0,
+          32.0,
+          "Warm and clear, comfortable weather",
+          0.02
+        ],
+        "3": [
+          21.5,
+          35.5,
+          "Warm summer onset, dry heat",
+          0.05
+        ],
+        "4": [
+          24.5,
+          38.5,
+          "Hot summer, peak daytime heat",
+          0.08
+        ],
+        "5": [
+          26.0,
+          39.5,
+          "Very hot, stay hydrated for outdoor visits",
+          0.1
+        ],
+        "6": [
+          24.0,
+          34.5,
+          "Monsoon begins, relief from summer heat",
+          0.4
+        ],
+        "7": [
+          22.5,
+          31.0,
+          "Pleasant and overcast with regular showers",
+          0.55
+        ],
+        "8": [
+          22.0,
+          30.0,
+          "Cool breeze, cloudy with moderate rain",
+          0.55
+        ],
+        "9": [
+          22.0,
+          31.0,
+          "Pleasant, scattered rain showers",
+          0.4
+        ],
+        "10": [
+          20.0,
+          31.0,
+          "Pleasant autumn, comfortable sightseeing",
+          0.15
+        ],
+        "11": [
+          16.5,
+          29.5,
+          "Cool nights, mild sunny days",
+          0.05
+        ],
+        "12": [
+          14.5,
+          28.5,
+          "Crisp winter mornings, ideal travel weather",
+          0.02
+        ]
+      }
+    },
+    "agra": {
+      "name": "Agra",
+      "months": {
+        "1": [
+          8.0,
+          22.0,
+          "Chilly winter, morning mist, great Taj Mahal views",
+          0.05
+        ],
+        "2": [
+          10.5,
+          25.5,
+          "Pleasant sunshine, comfortable sightseeing",
+          0.05
+        ],
+        "3": [
+          16.0,
+          32.0,
+          "Warm and dry spring days",
+          0.05
+        ],
+        "4": [
+          22.5,
+          38.0,
+          "Hot summer, early morning visits recommended",
+          0.05
+        ],
+        "5": [
+          26.5,
+          41.5,
+          "Very hot summer, carry sun protection",
+          0.1
+        ],
+        "6": [
+          28.5,
+          40.0,
+          "Hot and muggy, occasional pre-monsoon showers",
+          0.25
+        ],
+        "7": [
+          26.5,
+          35.0,
+          "Monsoon rains, overcast skies, gardens lush",
+          0.5
+        ],
+        "8": [
+          25.5,
+          33.0,
+          "Humid and rainy, dramatic monument skies",
+          0.5
+        ],
+        "9": [
+          24.5,
+          34.0,
+          "Warm, receding rains, clear photography",
+          0.25
+        ],
+        "10": [
+          19.0,
+          33.5,
+          "Pleasant autumn, ideal Taj Mahal season",
+          0.05
+        ],
+        "11": [
+          13.0,
+          29.0,
+          "Crisp and cool, excellent sightseeing weather",
+          0.02
+        ],
+        "12": [
+          8.5,
+          24.0,
+          "Chilly winter, morning fog possible",
+          0.02
+        ]
+      }
+    },
+    "varanasi": {
+      "name": "Varanasi",
+      "months": {
+        "1": [
+          9.0,
+          23.0,
+          "Cold winter, misty mornings on the ghats",
+          0.05
+        ],
+        "2": [
+          12.0,
+          26.5,
+          "Pleasant and sunny, great river views",
+          0.05
+        ],
+        "3": [
+          17.5,
+          33.0,
+          "Warm spring sunshine, comfortable evenings",
+          0.05
+        ],
+        "4": [
+          23.5,
+          38.5,
+          "Hot and dry summer, early morning boat rides best",
+          0.05
+        ],
+        "5": [
+          27.0,
+          41.0,
+          "Very hot summer days",
+          0.1
+        ],
+        "6": [
+          28.0,
+          38.5,
+          "Hot and humid, pre-monsoon clouds",
+          0.3
+        ],
+        "7": [
+          26.0,
+          33.5,
+          "Monsoon rains, high Ganga river levels",
+          0.6
+        ],
+        "8": [
+          25.5,
+          32.5,
+          "Monsoon showers, lush ghat atmosphere",
+          0.6
+        ],
+        "9": [
+          24.5,
+          32.5,
+          "Receding rains, pleasant evening aarti",
+          0.35
+        ],
+        "10": [
+          20.0,
+          32.0,
+          "Pleasant autumn, Dev Deepawali season",
+          0.08
+        ],
+        "11": [
+          14.0,
+          28.5,
+          "Cool and comfortable, prime travel season",
+          0.02
+        ],
+        "12": [
+          9.5,
+          24.5,
+          "Chilly winter, morning boat rides in fog",
+          0.02
+        ]
+      }
+    },
+    "ooty": {
+      "name": "Ooty",
+      "months": {
+        "1": [
+          5.5,
+          20.0,
+          "Crisp cold mornings, sunny afternoons, peak season",
+          0.05
+        ],
+        "2": [
+          6.5,
+          21.0,
+          "Pleasant sunshine, clear mountain air",
+          0.05
+        ],
+        "3": [
+          8.5,
+          22.5,
+          "Warm days, blooming botanical gardens",
+          0.1
+        ],
+        "4": [
+          10.5,
+          23.5,
+          "Pleasant summer escape, ideal weather",
+          0.2
+        ],
+        "5": [
+          11.5,
+          23.0,
+          "Flower show season, afternoon showers",
+          0.35
+        ],
+        "6": [
+          10.5,
+          18.5,
+          "Southwest monsoon onset, misty hills and rain",
+          0.6
+        ],
+        "7": [
+          10.0,
+          17.5,
+          "Wet and chilly monsoon, lush green tea estates",
+          0.7
+        ],
+        "8": [
+          10.0,
+          17.5,
+          "Cool monsoon showers, fog and clouds",
+          0.65
+        ],
+        "9": [
+          9.5,
+          18.5,
+          "Mists clearing, pleasant mountain sunshine",
+          0.45
+        ],
+        "10": [
+          9.0,
+          19.5,
+          "Northeast monsoon showers, cool and scenic",
+          0.5
+        ],
+        "11": [
+          7.5,
+          19.5,
+          "Cool autumn, clearing skies",
+          0.25
+        ],
+        "12": [
+          5.5,
+          19.5,
+          "Chilly winter, frosty night temperatures",
+          0.08
+        ]
+      }
+    },
+    "munnar": {
+      "name": "Munnar",
+      "months": {
+        "1": [
+          10.0,
+          23.0,
+          "Chilly mornings, clear skies, lush tea valleys",
+          0.05
+        ],
+        "2": [
+          11.0,
+          24.5,
+          "Pleasant sunshine, excellent trekking weather",
+          0.05
+        ],
+        "3": [
+          13.0,
+          26.0,
+          "Warm and sunny, mild hill climate",
+          0.1
+        ],
+        "4": [
+          15.0,
+          26.5,
+          "Comfortable escape from plains, evening mist",
+          0.25
+        ],
+        "5": [
+          15.5,
+          25.5,
+          "Pre-monsoon showers, green rolling hills",
+          0.4
+        ],
+        "6": [
+          14.0,
+          21.5,
+          "Monsoon onset, misty hills, cascading waterfalls",
+          0.75
+        ],
+        "7": [
+          13.5,
+          20.5,
+          "Heavy monsoon rainfall, dramatic valley fog",
+          0.85
+        ],
+        "8": [
+          13.5,
+          20.5,
+          "Monsoon showers, lush greenery everywhere",
+          0.8
+        ],
+        "9": [
+          13.5,
+          22.0,
+          "Receding monsoon, blooming valleys",
+          0.5
+        ],
+        "10": [
+          13.0,
+          23.0,
+          "Northeast monsoon showers, scenic cloudscapes",
+          0.5
+        ],
+        "11": [
+          12.0,
+          22.5,
+          "Pleasant and cool, great sightseeing weather",
+          0.25
+        ],
+        "12": [
+          10.5,
+          22.0,
+          "Crisp winter chill, misty mornings",
+          0.08
+        ]
+      }
+    },
+    "paris": {
+      "name": "Paris",
+      "months": {
+        "1": [
+          2.5,
+          7.5,
+          "Cold winter, occasional drizzle or light snow",
+          0.35
+        ],
+        "2": [
+          2.8,
+          8.5,
+          "Chilly, crisp winter sunshine",
+          0.3
+        ],
+        "3": [
+          5.0,
+          12.5,
+          "Cool spring, blooming city parks",
+          0.3
+        ],
+        "4": [
+          7.5,
+          16.0,
+          "Mild spring sunshine, occasional showers",
+          0.3
+        ],
+        "5": [
+          11.0,
+          20.0,
+          "Pleasant and warm, long daylight hours",
+          0.35
+        ],
+        "6": [
+          14.0,
+          23.5,
+          "Warm summer, ideal outdoor cafe weather",
+          0.3
+        ],
+        "7": [
+          16.0,
+          25.5,
+          "Warm and sunny, summer festivals",
+          0.25
+        ],
+        "8": [
+          15.5,
+          25.0,
+          "Warm, quiet city season, pleasant evenings",
+          0.25
+        ],
+        "9": [
+          12.5,
+          21.0,
+          "Pleasant autumn, mild and comfortable",
+          0.3
+        ],
+        "10": [
+          9.0,
+          16.0,
+          "Crisp autumn, golden foliage in Tuileries",
+          0.35
+        ],
+        "11": [
+          5.5,
+          11.0,
+          "Cool and overcast, autumn chill",
+          0.35
+        ],
+        "12": [
+          3.0,
+          8.0,
+          "Chilly winter, festive holiday lights",
+          0.35
+        ]
+      }
+    },
+    "london": {
+      "name": "London",
+      "months": {
+        "1": [
+          2.5,
+          8.5,
+          "Cold and overcast, short winter days",
+          0.4
+        ],
+        "2": [
+          2.5,
+          9.0,
+          "Chilly, occasional light rain",
+          0.35
+        ],
+        "3": [
+          4.0,
+          11.5,
+          "Cool spring, sunny intervals",
+          0.35
+        ],
+        "4": [
+          6.0,
+          14.5,
+          "Mild spring, April showers",
+          0.35
+        ],
+        "5": [
+          9.0,
+          18.0,
+          "Pleasant and mild, green royal parks",
+          0.3
+        ],
+        "6": [
+          12.0,
+          21.0,
+          "Warm and comfortable, long summer evenings",
+          0.3
+        ],
+        "7": [
+          14.0,
+          23.5,
+          "Warmest month, great sightseeing weather",
+          0.3
+        ],
+        "8": [
+          14.0,
+          23.0,
+          "Pleasant summer warmth, occasional showers",
+          0.3
+        ],
+        "9": [
+          11.5,
+          19.5,
+          "Mild autumn, comfortable walking weather",
+          0.3
+        ],
+        "10": [
+          8.5,
+          15.5,
+          "Crisp autumn, golden leaves, cool breezes",
+          0.35
+        ],
+        "11": [
+          5.5,
+          11.5,
+          "Cool and damp, early winter chill",
+          0.4
+        ],
+        "12": [
+          3.0,
+          9.0,
+          "Cold winter, festive lights, crisp air",
+          0.4
+        ]
+      }
+    },
+    "dubai": {
+      "name": "Dubai",
+      "months": {
+        "1": [
+          14.5,
+          24.0,
+          "Pleasant winter sunshine, perfect beach weather",
+          0.05
+        ],
+        "2": [
+          15.5,
+          25.5,
+          "Comfortably warm, clear skies",
+          0.05
+        ],
+        "3": [
+          18.0,
+          28.5,
+          "Warm spring sunshine, great outdoor dining",
+          0.05
+        ],
+        "4": [
+          21.5,
+          33.0,
+          "Hot and sunny, warm pool and beach waters",
+          0.02
+        ],
+        "5": [
+          25.0,
+          38.0,
+          "Very hot summer onset, air-conditioned attractions best",
+          0.01
+        ],
+        "6": [
+          28.0,
+          40.0,
+          "Extremely hot summer, indoor activities",
+          0.0
+        ],
+        "7": [
+          30.5,
+          41.5,
+          "Peak summer heat and humidity",
+          0.0
+        ],
+        "8": [
+          31.0,
+          41.5,
+          "Very hot and humid, evening malls and dining",
+          0.0
+        ],
+        "9": [
+          28.0,
+          39.0,
+          "Hot, sea water very warm",
+          0.0
+        ],
+        "10": [
+          24.0,
+          35.5,
+          "Warm autumn, outdoor beach season resumes",
+          0.01
+        ],
+        "11": [
+          20.0,
+          31.0,
+          "Pleasant warmth, ideal sightseeing season",
+          0.02
+        ],
+        "12": [
+          16.5,
+          26.5,
+          "Comfortable winter warmth, balmy evenings",
+          0.05
+        ]
+      }
+    }
+  }
+}

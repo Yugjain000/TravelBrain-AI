@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TravelBrain: Start Server",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "uvicorn", "app:app", "--reload", "--port", "8000"],
+      "problemMatcher": [],
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "TravelBrain: Run Full Test Suite",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "unittest", "discover", "-s", "tests", "-p", "test_*.py", "-v"],
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "TravelBrain: Run 30-Query Benchmark",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": ["eval/run_eval.py"],
+      "problemMatcher": [],
+      "group": "none"
+    },
+    {
+      "label": "TravelBrain: Run Phase 4 E2E Test",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": ["scripts/test_phase4_e2e.py"],
+      "problemMatcher": [],
+      "group": "none"
+    }
+  ]
+}

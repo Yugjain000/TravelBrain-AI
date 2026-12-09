@@ -1,0 +1,139 @@
+{
+  "_comment": "Station codes used by places.json. This list only proves a code is spelled consistently; it does not prove the station is the right one. Replace with a full station list when the timetable source is chosen.",
+  "NDLS": {
+    "name": "New Delhi",
+    "state": "Delhi"
+  },
+  "NGP": {
+    "name": "Nagpur Junction",
+    "state": "Maharashtra"
+  },
+  "CDG": {
+    "name": "Chandigarh",
+    "state": "Chandigarh"
+  },
+  "JDNX": {
+    "name": "Joginder Nagar",
+    "state": "Himachal Pradesh"
+  },
+  "NJP": {
+    "name": "New Jalpaiguri",
+    "state": "West Bengal"
+  },
+  "SINA": {
+    "name": "Srinagar",
+    "state": "Jammu and Kashmir"
+  },
+  "KLK": {
+    "name": "Kalka",
+    "state": "Haryana"
+  },
+  "PTK": {
+    "name": "Pathankot Junction",
+    "state": "Punjab"
+  },
+  "HW": {
+    "name": "Haridwar Junction",
+    "state": "Uttarakhand"
+  },
+  "RKSH": {
+    "name": "Rishikesh",
+    "state": "Uttarakhand"
+  },
+  "JAT": {
+    "name": "Jammu Tawi",
+    "state": "Jammu and Kashmir"
+  },
+  "AWY": {
+    "name": "Aluva",
+    "state": "Kerala"
+  },
+  "ERS": {
+    "name": "Ernakulam Junction",
+    "state": "Kerala"
+  },
+  "CSMT": {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "state": "Maharashtra"
+  },
+  "MMCT": {
+    "name": "Mumbai Central",
+    "state": "Maharashtra"
+  },
+  "SBC": {
+    "name": "KSR Bengaluru",
+    "state": "Karnataka"
+  },
+  "HWH": {
+    "name": "Howrah Junction",
+    "state": "West Bengal"
+  },
+  "MAS": {
+    "name": "MGR Chennai Central",
+    "state": "Tamil Nadu"
+  },
+  "SC": {
+    "name": "Secunderabad Junction",
+    "state": "Telangana"
+  },
+  "MAO": {
+    "name": "Madgaon Junction",
+    "state": "Goa"
+  },
+  "THVM": {
+    "name": "Thivim",
+    "state": "Goa"
+  },
+  "JP": {
+    "name": "Jaipur Junction",
+    "state": "Rajasthan"
+  },
+  "AGC": {
+    "name": "Agra Cantt",
+    "state": "Uttar Pradesh"
+  },
+  "BSB": {
+    "name": "Varanasi Junction",
+    "state": "Uttar Pradesh"
+  },
+  "UDZ": {
+    "name": "Udaipur City",
+    "state": "Rajasthan"
+  },
+  "DDN": {
+    "name": "Dehradun",
+    "state": "Uttarakhand"
+  },
+  "KGM": {
+    "name": "Kathgodam",
+    "state": "Uttarakhand"
+  },
+  "MTP": {
+    "name": "Mettupalayam",
+    "state": "Tamil Nadu"
+  },
+  "CBE": {
+    "name": "Coimbatore Junction",
+    "state": "Tamil Nadu"
+  },
+  "KQN": {
+    "name": "Kodaikanal Road",
+    "state": "Tamil Nadu"
+  },
+  "MYS": {
+    "name": "Mysuru Junction",
+    "state": "Karnataka"
+  },
+  "PDY": {
+    "name": "Puducherry",
+    "state": "Puducherry"
+  },
+  "ALLP": {
+    "name": "Alappuzha",
+    "state": "Kerala"
+  },
+  "JSM": {
+    "name": "Jaisalmer",
+    "state": "Rajasthan"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_comment": "ROUGH PLANNING ASSUMPTIONS, not real prices. lodging = per ROOM per night (two travellers share one room). daily = food + local transport + activities per PERSON per day. Edit these for your destination mix. The app always labels amounts from this table as estimates.",
+  "USD": {
+    "budget": {
+      "lodging": 40,
+      "daily": 35
+    },
+    "mid": {
+      "lodging": 100,
+      "daily": 80
+    },
+    "luxury": {
+      "lodging": 250,
+      "daily": 200
+    }
+  },
+  "EUR": {
+    "budget": {
+      "lodging": 40,
+      "daily": 35
+    },
+    "mid": {
+      "lodging": 95,
+      "daily": 75
+    },
+    "luxury": {
+      "lodging": 230,
+      "daily": 185
+    }
+  },
+  "GBP": {
+    "budget": {
+      "lodging": 35,
+      "daily": 30
+    },
+    "mid": {
+      "lodging": 85,
+      "daily": 65
+    },
+    "luxury": {
+      "lodging": 210,
+      "daily": 160
+    }
+  },
+  "INR": {
+    "budget": {
+      "lodging": 1800,
+      "daily": 900
+    },
+    "mid": {
+      "lodging": 3800,
+      "daily": 1800
+    },
+    "luxury": {
+      "lodging": 12000,
+      "daily": 4500
+    }
+  }
+}

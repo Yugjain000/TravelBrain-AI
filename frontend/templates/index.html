@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBrain AI — Multi-Agent Travel Planner</title>
+  <meta name="description" content="A LangGraph multi-agent system that plans flights, trains, hotels, weather and day-by-day itineraries." />
+  <link rel="stylesheet" href="/static/css/styles.css?v=22" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="grid"></span>
+  </div>
+
+  <div class="layout" id="appLayout">
+
+    <!-- ============================================================
+         DESKTOP SIDEBAR NAVIGATION (App Shell)
+         ============================================================ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a class="brand" href="#landing" id="sidebarBrand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17.8 19.2 16 11l3.5-3.5a2.1 2.1 0 0 0-3-3L13 8 4.8 6.2a.8.8 0 0 0-.8 1.3L8 11l-2 2-2.2-.5a.6.6 0 0 0-.6 1L5 16l2.5 1.8a.6.6 0 0 0 1-.6L8 15l2-2 3.5 4a.8.8 0 0 0 1.3-.8Z"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>TravelBrain</strong>
+            <em>AI</em>
+          </span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="#home" class="nav-item" data-view="home" id="navHome">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home Dashboard</span>
+        </a>
+        <a href="#landing" class="nav-item" data-view="landing" id="navLanding">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>Welcome Showcase</span>
+        </a>
+        <a href="#plan" class="nav-item" data-view="plan" id="navPlan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span>AI Trip Planner</span>
+          <span class="nav-badge">AI</span>
+        </a>
+
+        <div class="nav-section-label">Trip Manager</div>
+        <a href="#itinerary" class="nav-item" data-view="itinerary" id="navItinerary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          <span>Smart Itinerary</span>
+        </a>
+        <a href="#budget" class="nav-item" data-view="budget" id="navBudget">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <span>Budget Planner</span>
+        </a>
+        <a href="#bookings" class="nav-item" data-view="bookings" id="navBookings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20M2 14h20M2 10h20M6 6h12"/></svg>
+          <span>Booking &amp; Stays</span>
+        </a>
+
+        <div class="nav-section-label">Discover</div>
+        <a href="#explore" class="nav-item" data-view="explore" id="navExplore">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span>Explore 30 Places</span>
+        </a>
+        <a href="#trips" class="nav-item" data-view="trips" id="navTrips">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><polyline points="10 2 10 10 13 7 16 10 16 2"/></svg>
+          <span>My Trips</span>
+        </a>
+        <a href="#profile" class="nav-item" data-view="profile" id="navProfile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Profile &amp; Settings</span>
+        </a>
+
+        <div class="nav-section-label" id="adminNavSectionLabel" hidden>Administration</div>
+        <a href="#admin" class="nav-item" data-view="admin" id="navAdmin" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg>
+          <span>Admin Console</span>
+          <span class="nav-badge admin-badge">System</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-chip" id="sidebarUserChip">
+          <div class="avatar" id="userAvatar">G</div>
+          <div class="user-details">
+            <span class="user-name" id="userNameDisplay">Guest Traveler</span>
+            <span class="user-role" id="userRoleDisplay">Sign in to save</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ============================================================
+         MAIN CONTENT AREA
+         ============================================================ -->
+    <main class="main">
+
+      <!-- TOPBAR HEADER -->
+      <header class="topbar">
+        <button class="icon-btn mobile-toggle" id="sidebarToggle" type="button" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+
+        <div class="topbar-title">
+          <span class="view-indicator" id="viewIndicator">Home Dashboard</span>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="status" id="apiStatus" data-state="checking" type="button" title="Agent API status">
+            <span class="status-dot"></span>
+            <span class="status-text">Checking…</span>
+          </button>
+
+          <button class="btn btn-soft btn-sm" id="newTripBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            <span class="btn-label">New trip</span>
+          </button>
+
+          <button class="btn btn-outline btn-sm auth-btn" id="authBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>
+            <span class="btn-label" id="authBtnLabel">Sign in</span>
+          </button>
+
+          <button class="icon-btn" id="settingsBtn" type="button" aria-label="Settings" title="API Credentials">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+          </button>
+
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle colour theme" title="Toggle theme">
+            <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+            <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- ============================================================
+           VIEWS CONTAINER
+           ============================================================ -->
+      <div class="views-container">
+
+        <!-- ------------------------------------------------------------
+             SCREEN 1: WELCOME / LANDING SHOWCASE (#viewLanding)
+             ------------------------------------------------------------ -->
+        <section class="view-panel" id="viewLanding">
+          <div class="landing-content">
+            <div class="landing-badge">
+              <span class="badge-dot"></span>
+              <span>Next-Gen LangGraph Multi-Agent Engine</span>
+            </div>
+
+            <h1 class="landing-title">
+              AI Travel Planning Grounded in <span class="grad">Reality</span>.
+            </h1>
+
+            <p class="landing-sub">
+              No hallucinated flight numbers. No phantom hotel prices. TravelBrain couples real IRCTC train corridors, verified hotel room rates, 30-year IMD climate data, and daily spend math into one cohesive itinerary.
+            </p>
+
+            <div class="landing-actions">
+              <button class="btn btn-primary btn-lg" id="landingPlanBtn" type="button">
+                <span>Start Planning Now</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+              <button class="btn btn-outline btn-lg" id="landingExploreBtn" type="button">
+                <span>Explore 30 Indian Places</span>
+              </button>
+            </div>
+
+            <!-- 3 Trust & Feature Badges -->
+            <div class="feature-grid">
+              <div class="feature-card">
+                <div class="feature-icon feat-grounding">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3>Deterministic Grounding Guard</h3>
+                <p>Every price, hotel, and train is rigorously cross-checked. If real data is unavailable, it is clearly flagged as an estimate — never fabricated.</p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon feat-rail">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16M12 3v8M8 19l-2 3M16 19l2 3"/></svg>
+                </div>
+                <h3>37 IRCTC Rail Corridors &amp; Hotels</h3>
+                <p>Features authentic Vande Bharat Express and Shatabdi schedules with real arrival/departure times, plus verified properties with real rupee room rates.</p>
+              </div>
+
+              <div class="feature-card">
+                <div class="feature-icon feat-budget">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 18V6"/></svg>
+                </div>
+                <h3>Realistic Occupancy &amp; Budget Math</h3>
+                <p>Computes room counts by party size (ceil(pax/2)), factors realistic Indian food/cab costs, and lets you track actual spending.</p>
+              </div>
+            </div>
+
+            <!-- Popular Destinations Showcase -->
+            <div class="destinations-showcase">
+              <div class="section-head">
+                <h2>Popular Indian Destinations</h2>
+                <p>Curated with real transit connections and seasonal recommendations.</p>
+              </div>
+
+              <div class="dest-grid" id="landingDestGrid">
+                <!-- Udaipur Card -->
+                <div class="dest-card" data-city="Udaipur">
+                  <div class="dest-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?w=600&auto=format&fit=crop&q=80" alt="Udaipur" loading="lazy" />
+                    <span class="dest-season">Oct – Mar</span>
+                  </div>
+                  <div class="dest-body">
+                    <h3>Udaipur, Rajasthan</h3>
+                    <p class="dest-desc">City of Lakes, royal palaces, and the 20979 Delhi Cantt Vande Bharat corridor.</p>
+                    <div class="dest-meta">
+                      <span class="dest-tag">Heritage &amp; Romance</span>
+                      <button class="btn btn-soft btn-xs plan-dest-btn" data-dest="Udaipur">Plan Trip</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Ooty Card -->
+                <div class="dest-card" data-city="Ooty">
+                  <div class="dest-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?w=600&auto=format&fit=crop&q=80" alt="Ooty" loading="lazy" />
+                    <span class="dest-season">Oct – Jun</span>
+                  </div>
+                  <div class="dest-body">
+                    <h3>Ooty, Tamil Nadu</h3>
+                    <p class="dest-desc">Queen of Nilgiri Hills, toy train corridor from Mettupalayam, and tea estates.</p>
+                    <div class="dest-meta">
+                      <span class="dest-tag">Hills &amp; Nature</span>
+                      <button class="btn btn-soft btn-xs plan-dest-btn" data-dest="Ooty">Plan Trip</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Goa Card -->
+                <div class="dest-card" data-city="Goa">
+                  <div class="dest-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&auto=format&fit=crop&q=80" alt="Goa" loading="lazy" />
+                    <span class="dest-season">Nov – Feb</span>
+                  </div>
+                  <div class="dest-body">
+                    <h3>Goa</h3>
+                    <p class="dest-desc">Coastal beaches, Portuguese heritage, seafood shacks, and water sports.</p>
+                    <div class="dest-meta">
+                      <span class="dest-tag">Beaches &amp; Nightlife</span>
+                      <button class="btn btn-soft btn-xs plan-dest-btn" data-dest="Goa">Plan Trip</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Jaipur Card -->
+                <div class="dest-card" data-city="Jaipur">
+                  <div class="dest-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=600&auto=format&fit=crop&q=80" alt="Jaipur" loading="lazy" />
+                    <span class="dest-season">Oct – Mar</span>
+                  </div>
+                  <div class="dest-body">
+                    <h3>Jaipur, Rajasthan</h3>
+                    <p class="dest-desc">The historic Pink City, Amber Fort, Hawa Mahal, and vibrant bazaar culture.</p>
+                    <div class="dest-meta">
+                      <span class="dest-tag">Culture &amp; Forts</span>
+                      <button class="btn btn-soft btn-xs plan-dest-btn" data-dest="Jaipur">Plan Trip</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------------------
+             SCREEN 3: HOME DASHBOARD (#viewHome)
+             ------------------------------------------------------------ -->
+        <section class="view-panel" id="viewHome">
+          <div class="home-container">
+            <!-- Welcome Header -->
+            <div class="home-welcome">
+              <div class="welcome-text">
+                <h1 id="homeGreeting">Welcome to TravelBrain!</h1>
+                <p>Plan your next realistic itinerary with live transit, hotel rates, and budget intelligence.</p>
+              </div>
+              <button class="btn btn-primary" id="homeQuickPlanBtn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                <span>Plan a New Trip</span>
+              </button>
+            </div>
+
+            <!-- Active / Recent Trip Highlight Card -->
+            <div class="active-trip-card" id="activeTripCard">
+              <div class="active-trip-header">
+                <div class="active-badge">Active Itinerary</div>
+                <span class="trip-updated-time" id="activeTripTime">Ready to plan</span>
+              </div>
+              <div class="active-trip-body">
+                <h2 id="activeTripTitle">No active trip currently loaded</h2>
+                <p id="activeTripDesc">Use the AI Trip Planner to create an itinerary with trains, flights, hotels, and sights.</p>
+                <div class="active-trip-actions">
+                  <button class="btn btn-soft btn-sm" id="resumeTripBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    <span id="resumeTripBtnLabel">Launch Trip Planner</span>
+                  </button>
+                  <button class="btn btn-ghost btn-sm" id="viewExpensesQuickBtn" hidden>
+                    <span>Track Budget</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Action Portals -->
+            <div class="home-actions-grid">
+              <div class="action-portal" data-target="plan">
+                <div class="portal-icon icon-cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <h3>AI Trip Planner</h3>
+                <p>Custom multi-agent trip builder with real pricing and IRCTC rail options.</p>
+                <span class="portal-link">Start Planning &rarr;</span>
+              </div>
+
+              <div class="action-portal" data-target="explore">
+                <div class="portal-icon icon-teal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                </div>
+                <h3>Explore 30 Places</h3>
+                <p>Browse curated Indian destinations by season, budget, and travel style.</p>
+                <span class="portal-link">Browse Catalog &rarr;</span>
+              </div>
+
+              <div class="action-portal" data-target="budget">
+                <div class="portal-icon icon-amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <h3>Budget &amp; Expenses</h3>
+                <p>Track real spending against estimates with category progress bars.</p>
+                <span class="portal-link">Open Budget &rarr;</span>
+              </div>
+
+              <div class="action-portal" data-target="trips">
+                <div class="portal-icon icon-violet">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg>
+                </div>
+                <h3>My Trips</h3>
+                <p>Manage, share, and export your saved upcoming and completed itineraries.</p>
+                <span class="portal-link">View My Trips &rarr;</span>
+              </div>
+            </div>
+
+            <!-- Popular Corridors -->
+            <div class="quick-corridors">
+              <div class="corridor-head">
+                <h3>High-Speed Corridors &amp; Classic Getaways</h3>
+                <small>1-Click instant trip prompts</small>
+              </div>
+              <div class="corridor-chips">
+                <button class="corridor-chip" type="button" data-prompt="Plan a 7 day trip to Udaipur from Delhi for 5 persons, mid-range budget, taking the Vande Bharat train.">
+                  <span>🚆</span>
+                  <strong>Delhi &rarr; Udaipur</strong>
+                  <em>Vande Bharat · 7 Days</em>
+                </button>
+                <button class="corridor-chip" type="button" data-prompt="Plan a 4 day getaway to Ooty from Bangalore for 4 friends, relaxed pace, with toy train ride.">
+                  <span>⛰️</span>
+                  <strong>Bangalore &rarr; Ooty</strong>
+                  <em>Nilgiri Hills · 4 Days</em>
+                </button>
+                <button class="corridor-chip" type="button" data-prompt="Plan a 5 day beach and heritage trip to Goa from Mumbai for 2 people with luxury hotel.">
+                  <span>🏖️</span>
+                  <strong>Mumbai &rarr; Goa</strong>
+                  <em>Coastal · 5 Days</em>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------------------
+             SCREEN 4: AI TRIP GENERATOR / PLANNER VIEW (#viewPlan)
+             ------------------------------------------------------------ -->
+        <section class="view-panel" id="viewPlan">
+          <datalist id="indianDestinationsList">
+            <option value="Delhi">
+            <option value="Udaipur">
+            <option value="Ooty">
+            <option value="Goa">
+            <option value="Jaipur">
+            <option value="Manali">
+            <option value="Shimla">
+            <option value="Mumbai">
+            <option value="Bangalore">
+            <option value="Varanasi">
+            <option value="Agra">
+            <option value="Munnar">
+            <option value="Kochi">
+            <option value="Srinagar">
+            <option value="Amritsar">
+            <option value="Rishikesh">
+            <option value="Darjeeling">
+            <option value="Jodhpur">
+            <option value="Jaisalmer">
+            <option value="Mysore">
+            <option value="Hampi">
+            <option value="Alleppey">
+            <option value="Pondicherry">
+            <option value="Leh Ladakh">
+            <option value="Shillong">
+            <option value="Gangtok">
+            <option value="Khajuraho">
+            <option value="Mahabalipuram">
+            <option value="Pushkar">
+            <option value="Mount Abu">
+          </datalist>
+
+          <!-- Plan View Mode Switcher -->
+          <div class="plan-mode-bar">
+            <div class="mode-tabs">
+              <button class="mode-tab active" id="btnModeForm" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                <span>Structured Trip Planner</span>
+              </button>
+              <button class="mode-tab" id="btnModeChat" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>AI Chat Assistant</span>
+              </button>
+            </div>
+            <button class="btn btn-soft btn-sm" id="btnClearChat" type="button" title="Start a fresh conversation">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+              <span>Clear Chat</span>
+            </button>
+          </div>
+
+          <!-- MODE 1: STRUCTURED TRIP GENERATOR FORM -->
+          <div class="planner-form-container" id="plannerFormContainer">
+            <div class="planner-form-card">
+              <div class="form-header">
+                <h2>Generate Your Grounded Travel Plan</h2>
+                <p>Configured with deterministic IRCTC train schedules, verified hotel room rates, and real occupancy math.</p>
+              </div>
+
+              <form id="tripGenForm" autocomplete="off">
+                <!-- Row 1: Origin & Destination -->
+                <div class="form-section">
+                  <div class="form-section-title">
+                    <span class="step-num">1</span>
+                    <strong>Where and when are you traveling?</strong>
+                  </div>
+                  <div class="form-row form-grid-2">
+                    <div class="form-group">
+                      <label for="formOrigin">Starting City (Origin)</label>
+                      <input type="text" id="formOrigin" list="indianDestinationsList" placeholder="e.g. Delhi, Bangalore, Mumbai" value="Delhi" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="formDest">Destination</label>
+                      <input type="text" id="formDest" list="indianDestinationsList" placeholder="e.g. Udaipur, Ooty, Goa, Jaipur" value="Udaipur" required />
+                    </div>
+                  </div>
+                  <div class="form-row form-grid-2">
+                    <div class="form-group">
+                      <label for="formDate">Departure Date</label>
+                      <input type="date" id="formDate" />
+                    </div>
+                    <div class="form-group">
+                      <label for="formDays">Trip Duration</label>
+                      <div class="stepper-input">
+                        <button class="stepper-btn" id="btnDaysDec" type="button">−</button>
+                        <input type="number" id="formDays" min="1" max="30" value="7" />
+                        <span class="stepper-unit">Days</span>
+                        <button class="stepper-btn" id="btnDaysInc" type="button">+</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Row 2: Party Size & Type -->
+                <div class="form-section">
+                  <div class="form-section-title">
+                    <span class="step-num">2</span>
+                    <strong>Who is traveling? (Occupancy Math)</strong>
+                  </div>
+                  <div class="form-row form-grid-2">
+                    <div class="form-group">
+                      <label>Total Travellers</label>
+                      <div class="stepper-input">
+                        <button class="stepper-btn" id="btnPaxDec" type="button">−</button>
+                        <input type="number" id="formPax" min="1" max="20" value="5" />
+                        <span class="stepper-unit">People</span>
+                        <button class="stepper-btn" id="btnPaxInc" type="button">+</button>
+                      </div>
+                      <small class="form-hint" id="roomCalcHint">Requires 3 hotel rooms (2 guests per room)</small>
+                    </div>
+                    <div class="form-group">
+                      <label>Group Type</label>
+                      <div class="pills-selector" id="groupTypePills">
+                        <button class="pill-btn" type="button" data-val="solo">Solo</button>
+                        <button class="pill-btn" type="button" data-val="couple">Couple</button>
+                        <button class="pill-btn" type="button" data-val="family">Family</button>
+                        <button class="pill-btn active" type="button" data-val="friends">Friends Group</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Row 3: Budget & Travel Style -->
+                <div class="form-section">
+                  <div class="form-section-title">
+                    <span class="step-num">3</span>
+                    <strong>Budget Level &amp; Travel Pace</strong>
+                  </div>
+                  <div class="budget-cards-grid">
+                    <label class="budget-card">
+                      <input type="radio" name="formBudgetTier" value="budget" />
+                      <div class="bcard-body">
+                        <span class="bcard-icon">🏷️</span>
+                        <strong>Budget Friendly</strong>
+                        <small>₹1,800/night lodging · Trains/buses</small>
+                      </div>
+                    </label>
+                    <label class="budget-card active">
+                      <input type="radio" name="formBudgetTier" value="mid" checked />
+                      <div class="bcard-body">
+                        <span class="bcard-badge">Popular</span>
+                        <span class="bcard-icon">✨</span>
+                        <strong>Mid-Range Recommended</strong>
+                        <small>₹3,800/night verified · Vande Bharat/Cabs</small>
+                      </div>
+                    </label>
+                    <label class="budget-card">
+                      <input type="radio" name="formBudgetTier" value="luxury" />
+                      <div class="bcard-body">
+                        <span class="bcard-icon">👑</span>
+                        <strong>Luxury Experience</strong>
+                        <small>₹12,000/night heritage 5-star</small>
+                      </div>
+                    </label>
+                  </div>
+
+                  <div class="form-row form-grid-2" style="margin-top: 16px;">
+                    <div class="form-group">
+                      <label>Travel Pace</label>
+                      <div class="pills-selector" id="pacePills">
+                        <button class="pill-btn" type="button" data-val="relaxed">Relaxed</button>
+                        <button class="pill-btn active" type="button" data-val="balanced">Balanced</button>
+                        <button class="pill-btn" type="button" data-val="fast">Fast-Paced</button>
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label>Special Interests</label>
+                      <div class="chips-multi" id="formInterestChips">
+                        <button class="chip active" type="button" data-val="heritage">🏛️ Heritage</button>
+                        <button class="chip active" type="button" data-val="food">🍲 Food &amp; Bazaars</button>
+                        <button class="chip" type="button" data-val="nature">🌿 Nature</button>
+                        <button class="chip" type="button" data-val="lakes">⛵ Lakes/Beaches</button>
+                        <button class="chip" type="button" data-val="adventure">🧗 Adventure</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-submit-row">
+                  <button class="btn btn-primary btn-lg" id="btnSubmitPlanForm" type="submit">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                    <span>Generate Grounded Itinerary</span>
+                    <span class="spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- MODE 2: CONVERSATION & CHAT COMPOSER AREA -->
+          <div class="chat-container-wrap" id="chatContainerWrap" hidden>
+            <div class="conversation" id="conversation">
+              <!-- API Gate Setup -->
+              <section class="gate" id="setupGate" hidden>
+                <span class="gate-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+                </span>
+                <h2>No Live API</h2>
+                <p class="gate-sub" id="gateSub">The server has no API keys configured. Add them below to start planning.</p>
+                <div class="gate-creds" id="gateCreds"></div>
+                <div class="gate-actions">
+                  <button class="btn btn-primary" id="gateSave" type="button">
+                    <span class="btn-label">Connect</span>
+                    <span class="spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <p class="gate-foot">Keys entered here last for this browser session only.</p>
+              </section>
+
+              <!-- Hero state -->
+              <section class="hero" id="hero">
+                <h2>Tell us the trip.<br />We&rsquo;ll handle the <span class="grad">logistics</span>.</h2>
+                <p class="hero-sub">Flights, trains, hotels, weather, and a realistic day-by-day itinerary.</p>
+                <div class="suggestions" id="suggestions">
+                  <button class="suggestion" type="button" data-prompt="Plan a 7 day trip to Udaipur from Delhi for 5 persons, mid-range budget.">
+                    <span class="suggestion-emoji">🏰</span>
+                    <span class="suggestion-body">
+                      <strong>Delhi to Udaipur</strong>
+                      <small>7 days · 5 people · Vande Bharat</small>
+                    </span>
+                  </button>
+                  <button class="suggestion" type="button" data-prompt="Plan a 4 day trip to Ooty from Bangalore for 4 friends, relaxed pace.">
+                    <span class="suggestion-emoji">🌲</span>
+                    <span class="suggestion-body">
+                      <strong>Bangalore to Ooty</strong>
+                      <small>4 days · 4 friends · Nilgiri toy train</small>
+                    </span>
+                  </button>
+                  <button class="suggestion" type="button" data-prompt="Plan a 5 day trip to Goa from Mumbai for two people, mid-range budget.">
+                    <span class="suggestion-emoji">🏝️</span>
+                    <span class="suggestion-body">
+                      <strong>Mumbai to Goa</strong>
+                      <small>5 days · 2 travellers · beach getaway</small>
+                    </span>
+                  </button>
+                </div>
+              </section>
+
+              <!-- Message stream area -->
+              <div class="messages" id="messages"></div>
+            </div>
+
+            <!-- Composer Wrap -->
+            <div class="composer-wrap">
+              <form class="composer" id="composer" autocomplete="off">
+                <textarea id="input" rows="1" placeholder="Plan a 7 day trip to Udaipur from Delhi for 5 persons, mid-range budget…" aria-label="Describe your trip"></textarea>
+                <button type="submit" class="btn btn-primary send-btn" id="sendBtn" aria-label="Plan trip">
+                  <svg class="ico-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------------------
+             SCREEN 5: SMART ITINERARY VIEW (#viewItinerary)
+             ------------------------------------------------------------ -->
+        <section class="view-panel" id="viewItinerary">
+          <div class="itinerary-view-container">
+
+            <!-- Itinerary Header Bar -->
+            <div class="itinerary-header-card">
+              <div class="itinerary-header-info">
+                <div class="itinerary-status-badge">
+                  <span class="badge-dot"></span>
+                  <span id="itineraryStatusLabel">Grounded Itinerary Ready</span>
+                </div>
+                <h1 id="itineraryHeaderTitle">7 Days in Udaipur, Rajasthan</h1>
+                <div class="itinerary-meta-chips">
+                  <span class="meta-chip" id="itineraryDaysChip">7 Days / 6 Nights</span>
+                  <span class="meta-chip" id="itineraryPaxChip">5 Travellers (3 Rooms)</span>
+                  <span class="meta-chip chip-cost" id="itineraryCostChip">₹24,840 / person</span>
+                  <span class="meta-chip chip-source">Grounded Ground/IRCTC</span>
+                </div>
+              </div>
+
+              <!-- Action Toolbar -->
+              <div class="itinerary-toolbar">
+                <button class="btn btn-primary btn-sm" id="itinerarySaveBtn" type="button" title="Save to My Trips">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                  <span>Save Trip</span>
+                </button>
+                <button class="btn btn-primary btn-sm" id="itineraryPdfBtn" type="button" title="Save Itinerary as PDF">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                  <span>Save as PDF</span>
+                </button>
+                <button class="btn btn-soft btn-sm" id="itineraryShareBtn" type="button" title="Generate Share Link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+                  <span>Share</span>
+                </button>
+                <button class="btn btn-soft btn-sm" id="itineraryExportBtn" type="button" title="Export Plan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                  <span>Export</span>
+                </button>
+                <button class="btn btn-primary btn-sm" id="itineraryToggleQaBtn" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>Ask AI Assistant</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Spotlight Cards Row: Transit, Hotel, Weather -->
+            <div class="spotlight-cards-row">
+              <div class="spotlight-card" id="spotlightTransit">
+                <div class="spotlight-badge badge-rail">IRCTC Rail Corridor</div>
+                <h3 id="spotlightTransitTitle">Vande Bharat Express</h3>
+                <p id="spotlightTransitDesc">20979 Delhi Cantt &rarr; Udaipur City (14:10–22:30, 8h 20m)</p>
+                <div class="spotlight-footer">
+                  <span>Fastest Rail Connection</span>
+                  <strong class="spotlight-tag">Verified Timetable</strong>
+                </div>
+              </div>
+
+              <div class="spotlight-card" id="spotlightHotel">
+                <div class="spotlight-badge badge-hotel">Verified Lodging</div>
+                <h3 id="spotlightHotelTitle">Ginger Hotel New Delhi / Bloomrooms</h3>
+                <p id="spotlightHotelDesc">₹3,400 / room / night · 3 rooms for 5 guests</p>
+                <div class="spotlight-footer">
+                  <span>Room Occupancy Math: ceil(pax/2)</span>
+                  <strong class="spotlight-tag tag-green">Real Rates</strong>
+                </div>
+              </div>
+
+              <div class="spotlight-card" id="spotlightWeather">
+                <div class="spotlight-badge badge-weather">IMD Climate Outlook</div>
+                <h3 id="spotlightWeatherTitle">Pleasant &amp; Sunny</h3>
+                <p id="spotlightWeatherDesc">15°C – 28°C · 0 mm precipitation · Ideal sightseeing</p>
+                <div class="spotlight-footer">
+                  <span>30-Year Climatological Average</span>
+                  <strong class="spotlight-tag">Dry Season</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Day Tabs -->
+            <div class="day-tabs-wrapper">
+              <div class="day-tabs-scroller" id="itineraryDayTabs">
+                <button class="day-tab active" data-day="all" type="button">All Days Timeline</button>
+                <button class="day-tab" data-day="1" type="button">Day 1: Arrival</button>
+                <button class="day-tab" data-day="2" type="button">Day 2: Heritage</button>
+                <button class="day-tab" data-day="3" type="button">Day 3: Lakes</button>
+                <button class="day-tab" data-day="4" type="button">Day 4: Palaces</button>
+                <button class="day-tab" data-day="5" type="button">Day 5: Culture</button>
+                <button class="day-tab" data-day="6" type="button">Day 6: Markets</button>
+                <button class="day-tab" data-day="7" type="button">Day 7: Departure</button>
+              </div>
+            </div>
+
+            <!-- Dynamic Itinerary Timeline & Details -->
+            <div class="itinerary-content-card">
+              <div class="itinerary-body" id="itineraryRenderedBody">
+                <!-- Populated dynamically by app.js -->
+              </div>
+            </div>
+
+            <!-- Save Trip Action Callout Card -->
+            <div class="itinerary-save-callout-card" id="itineraryBottomSaveCard">
+              <div class="save-callout-left">
+                <div class="save-callout-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                </div>
+                <div>
+                  <h3>Ready to lock in this trip?</h3>
+                  <p>Save this complete grounded plan to your profile to track bookings, live budget, and offline access.</p>
+                </div>
+              </div>
+              <div class="save-callout-right">
+                <button type="button" class="btn btn-primary" id="itineraryBottomSaveBtn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                  <span>Save to My Trips</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Contextual Follow-Up Q&A Drawer (Embedded) -->
+            <div class="itinerary-qa-panel" id="itineraryQaPanel">
+              <div class="qa-panel-header">
+                <div class="qa-header-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+                  <strong>Ask About This Itinerary</strong>
+                </div>
+                <small>Powered by Contextual Q&amp;A Agent</small>
+              </div>
+
+              <!-- Quick Query Chips -->
+              <div class="qa-quick-chips">
+                <button class="qa-chip" type="button" data-q="Explain Day 2 in more detail with restaurant suggestions.">Explain Day 2 in detail</button>
+                <button class="qa-chip" type="button" data-q="What are the entry ticket prices for all monuments on this trip?">Ticket costs &amp; timings</button>
+                <button class="qa-chip" type="button" data-q="What packing and local transport tips do you recommend?">Packing &amp; Cab advice</button>
+              </div>
+
+              <div class="qa-messages-feed" id="qaMessagesFeed"></div>
+
+              <form class="qa-input-form" id="qaInputForm">
+                <input type="text" id="qaUserQuery" placeholder="Ask a question about this plan (e.g. 'Explain day 4', 'Best dinner near hotel?')..." />
+                <button class="btn btn-primary btn-sm" id="btnSendQa" type="submit">
+                  <span>Ask AI</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 6: SMART BUDGET PLANNER (#viewBudget)
+             ============================================================ -->
+        <section class="view-panel" id="viewBudget">
+          <div class="budget-view-container">
+            <!-- Header Row -->
+            <div class="view-header-row">
+              <div class="view-header-text">
+                <h2>Smart Budget Planner &amp; Expense Intelligence</h2>
+                <p>Standard double-occupancy lodging math, verified tier rates, and live multi-currency tracking.</p>
+              </div>
+              <div class="header-actions-group" style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                <div class="currency-toggle-bar" id="budgetCurrencyGroup">
+                  <button type="button" class="curr-btn active" data-curr="INR">&#8377; INR</button>
+                  <button type="button" class="curr-btn" data-curr="USD">$ USD</button>
+                  <button type="button" class="curr-btn" data-curr="EUR">&euro; EUR</button>
+                  <button type="button" class="curr-btn" data-curr="GBP">&pound; GBP</button>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="btnExportBudgetPdf" title="Save budget breakdown as PDF">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  <span>Save Budget as PDF</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Top Summary KPI Cards -->
+            <div class="budget-kpi-grid">
+              <div class="budget-kpi-card highlight">
+                <div class="kpi-label">Total Estimated Budget</div>
+                <div class="kpi-value" id="kpiTotalBudget">&#8377;42,500</div>
+                <div class="kpi-sub" id="kpiSubBudget">For 5 days &middot; 4 travellers</div>
+              </div>
+              <div class="budget-kpi-card">
+                <div class="kpi-label">Per Person Estimate</div>
+                <div class="kpi-value" id="kpiPerPerson">&#8377;10,625</div>
+                <div class="kpi-sub">Equal group split</div>
+              </div>
+              <div class="budget-kpi-card">
+                <div class="kpi-label">Lodging Requirement</div>
+                <div class="kpi-value" id="kpiRoomsRequired">2 Rooms</div>
+                <div class="kpi-sub" id="kpiRoomMath">2 Rooms (4 Nights &middot; Double Occupancy)</div>
+              </div>
+              <div class="budget-kpi-card">
+                <div class="kpi-label">Tracked Expenses</div>
+                <div class="kpi-value" id="kpiTotalSpent">&#8377;0</div>
+                <div class="kpi-sub" id="kpiRemainingBudget">Remaining: &#8377;42,500</div>
+              </div>
+            </div>
+
+            <!-- Budget Controls & Interactive Calculator -->
+            <div class="budget-calculator-card">
+              <div class="calc-header">
+                <h3>Interactive Budget Tuning</h3>
+                <span class="calc-badge">Real-time Recalculation</span>
+              </div>
+              <div class="calc-grid">
+                <div class="calc-control-group">
+                  <label for="budgetDaysInput">Trip Duration (Days)</label>
+                  <div class="calc-stepper">
+                    <button type="button" class="btn-step" id="btnBudgetDaysDec">&minus;</button>
+                    <input type="number" id="budgetDaysInput" value="5" min="1" max="30" />
+                    <button type="button" class="btn-step" id="btnBudgetDaysInc">&plus;</button>
+                  </div>
+                </div>
+
+                <div class="calc-control-group">
+                  <label for="budgetPaxInput">Number of Travellers</label>
+                  <div class="calc-stepper">
+                    <button type="button" class="btn-step" id="btnBudgetPaxDec">&minus;</button>
+                    <input type="number" id="budgetPaxInput" value="4" min="1" max="20" />
+                    <button type="button" class="btn-step" id="btnBudgetPaxInc">&plus;</button>
+                  </div>
+                </div>
+
+                <div class="calc-control-group">
+                  <label>Budget Tier</label>
+                  <div class="budget-tier-pills" id="budgetTierPills">
+                    <button type="button" class="pill-btn" data-tier="budget">Budget</button>
+                    <button type="button" class="pill-btn active" data-tier="mid">Mid-Range</button>
+                    <button type="button" class="pill-btn" data-tier="luxury">Luxury</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Category Breakdown Progress Bars -->
+            <div class="budget-breakdown-card">
+              <div class="breakdown-header">
+                <h3>Category Spending Allocations</h3>
+                <span class="text-muted text-sm">Deterministic breakdown based on Indian travel norms</span>
+              </div>
+
+              <div class="category-bars-list" id="categoryBarsList">
+                <!-- Dynamically updated via JS -->
+              </div>
+            </div>
+
+            <!-- Expense Logger Section -->
+            <div class="expense-tracker-card">
+              <div class="tracker-header">
+                <div>
+                  <h3>Trip Expense Tracker</h3>
+                  <p class="text-muted text-sm">Log real expenses to monitor actual spending against your budget ceiling.</p>
+                </div>
+                <button type="button" class="btn btn-soft btn-sm" id="btnClearExpenses">Clear Log</button>
+              </div>
+
+              <!-- Log Form -->
+              <form id="addExpenseForm" class="expense-input-form">
+                <div class="form-row form-grid-3">
+                  <div class="form-group">
+                    <label for="expDesc">Item / Description</label>
+                    <input type="text" id="expDesc" placeholder="e.g. Dinner at Ambrai Restaurant" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="expCategory">Category</label>
+                    <select id="expCategory">
+                      <option value="lodging">Hotel / Lodging</option>
+                      <option value="transit">Transit / Rail / Flight</option>
+                      <option value="food" selected>Food &amp; Dining</option>
+                      <option value="activities">Activities &amp; Sightseeing</option>
+                      <option value="misc">Miscellaneous / Shopping</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="expAmount">Amount</label>
+                    <div class="input-with-action">
+                      <input type="number" id="expAmount" placeholder="2500" min="1" required />
+                      <button type="submit" class="btn btn-primary btn-sm" id="btnAddExpense">Log Expense</button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Expense List Feed -->
+              <div class="expenses-feed" id="expensesFeed">
+                <div class="empty-feed-hint" id="emptyExpenseHint">No expenses logged yet. Add your first expense above!</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 7: BOOKING & ACCOMMODATIONS (#viewBookings)
+             ============================================================ -->
+        <section class="view-panel" id="viewBookings">
+          <div class="bookings-view-container">
+            <!-- Header Row -->
+            <div class="view-header-row">
+              <div class="view-header-text">
+                <h2>Accommodations &amp; Rail Corridors</h2>
+                <p>Verified hotel options with nightly rates and Indian Railways direct timetable schedules.</p>
+              </div>
+              <div class="bookings-tab-group" id="bookingsTabGroup">
+                <button type="button" class="tab-btn active" data-tab="hotels">Hotels &amp; Stays</button>
+                <button type="button" class="tab-btn" data-tab="trains">Indian Railways (IRCTC)</button>
+              </div>
+            </div>
+
+            <!-- Hotels Section -->
+            <div class="bookings-section-wrap" id="bookingsHotelsWrap">
+              <!-- Filter Bar -->
+              <div class="bookings-filter-bar">
+                <div class="filter-group">
+                  <label for="hotelCitySelect">Destination City:</label>
+                  <select id="hotelCitySelect" class="filter-select">
+                    <option value="all">All Available Destinations</option>
+                    <option value="manali">Manali</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="udaipur">Udaipur</option>
+                    <option value="jaipur">Jaipur</option>
+                    <option value="goa">Goa</option>
+                    <option value="ooty">Ooty</option>
+                    <option value="shimla">Shimla</option>
+                    <option value="agra">Agra</option>
+                    <option value="varanasi">Varanasi</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="bengaluru">Bengaluru</option>
+                    <option value="munnar">Munnar</option>
+                  </select>
+                </div>
+
+                <div class="tier-pills-filter" id="hotelTierFilter">
+                  <button type="button" class="pill-btn active" data-tier="all">All Tiers</button>
+                  <button type="button" class="pill-btn" data-tier="budget">Budget (Zostel / Hostels)</button>
+                  <button type="button" class="pill-btn" data-tier="mid">Mid-Range (Resorts)</button>
+                  <button type="button" class="pill-btn" data-tier="luxury">Luxury (Heritage / Spa)</button>
+                </div>
+              </div>
+
+              <!-- Hotels Grid -->
+              <div class="hotels-cards-grid" id="hotelsCardsGrid">
+                <!-- Dynamically populated from /api/catalog/hotels -->
+              </div>
+            </div>
+
+            <!-- Trains Section -->
+            <div class="bookings-section-wrap" id="bookingsTrainsWrap" hidden>
+              <!-- Train Filter Bar -->
+              <div class="bookings-filter-bar">
+                <div class="filter-group">
+                  <label for="trainCorridorSelect">Rail Corridor:</label>
+                  <select id="trainCorridorSelect" class="filter-select">
+                    <option value="all">All High-Speed Corridors</option>
+                    <option value="NDLS-CDG">New Delhi (NDLS) &harr; Chandigarh (CDG)</option>
+                    <option value="NDLS-JP">New Delhi (NDLS) &harr; Jaipur (JP)</option>
+                    <option value="NDLS-BSB">New Delhi (NDLS) &harr; Varanasi (BSB)</option>
+                    <option value="CSMT-MAO">Mumbai (CSMT) &harr; Goa Madgaon (MAO)</option>
+                    <option value="SBC-MYS">Bengaluru (SBC) &harr; Mysuru (MYS)</option>
+                  </select>
+                </div>
+                <div class="filter-hint-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><line x1="12" x2="12" y1="6" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                  <span>Verified IRCTC High-Speed Schedules</span>
+                </div>
+              </div>
+
+              <!-- Trains List -->
+              <div class="trains-cards-list" id="trainsCardsList">
+                <!-- Dynamically populated from /api/catalog/trains -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 8: EXPLORE 30 DESTINATIONS (#viewExplore)
+             ============================================================ -->
+        <section class="view-panel" id="viewExplore">
+          <div class="explore-view-container">
+            <!-- Header Row -->
+            <div class="view-header-row">
+              <div class="view-header-text">
+                <h2>Explore 30 Curated Indian Destinations</h2>
+                <p>Browse our verified destinations with seasonal climate, nearest airport/rail gateways, and 1-click trip planning.</p>
+              </div>
+              <div class="explore-search-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/></svg>
+                <input type="text" id="exploreSearchInput" placeholder="Search by city, state, or climate..." />
+              </div>
+            </div>
+
+            <!-- Explore Vibe Tabs -->
+            <div class="explore-tabs-bar" id="exploreTabsBar">
+              <button type="button" class="tab-btn active" data-vibe="all">All Destinations (30)</button>
+              <button type="button" class="tab-btn" data-vibe="hill_station">Hill Stations</button>
+              <button type="button" class="tab-btn" data-vibe="heritage">Heritage &amp; Culture</button>
+              <button type="button" class="tab-btn" data-vibe="beach">Beaches &amp; Coastal</button>
+              <button type="button" class="tab-btn" data-vibe="city">Major Hubs</button>
+            </div>
+
+            <!-- Destinations Cards Grid -->
+            <div class="explore-cards-grid" id="exploreCardsGrid">
+              <!-- Dynamically populated from /api/catalog/places -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------------------
+             SCREEN 9: MY SAVED TRIPS CATALOG (#viewTrips)
+             ------------------------------------------------------------ -->
+        <section class="view-panel" id="viewTrips">
+          <div class="trips-catalog-container">
+            <div class="trips-header-row">
+              <div class="trips-header-text">
+                <h1>My Saved Trips</h1>
+                <p>Manage, reopen, share, and export your personal travel itineraries.</p>
+              </div>
+              <button class="btn btn-primary" id="btnTripsNewPlan" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                <span>Plan New Trip</span>
+              </button>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="trips-filter-tabs">
+              <button class="trips-tab active" data-filter="all" type="button">All Trips (<span id="tripCountBadge">0</span>)</button>
+              <button class="trips-tab" data-filter="active" type="button">Upcoming &amp; Active</button>
+              <button class="trips-tab" data-filter="completed" type="button">Past Journeys</button>
+            </div>
+
+            <!-- Trips Grid -->
+            <div class="trips-grid" id="tripsGrid"></div>
+
+            <!-- Empty State -->
+            <div class="trips-empty-state" id="tripsEmptyState" hidden>
+              <div class="empty-icon">🎒</div>
+              <h3>No saved trips yet</h3>
+              <p>Create your first custom itinerary with the AI Trip Planner to save and share it here.</p>
+              <button class="btn btn-primary" id="btnEmptyPlan" type="button">Create Your First Trip</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 10: TRAVELER PROFILE & SETTINGS (#viewProfile)
+             ============================================================ -->
+        <section class="view-panel" id="viewProfile">
+          <div class="profile-view-container">
+            <!-- Header Row -->
+            <div class="view-header-row">
+              <div class="view-header-text">
+                <h2>Traveler Profile &amp; Preferences</h2>
+                <p>Personalize your default home departure hub, currency, travel pace, and session security.</p>
+              </div>
+              <div class="profile-status-pill" id="profileSessionPill">
+                <span class="status-dot"></span>
+                <span id="profileSessionLabel">Guest Mode (Local Browser Storage)</span>
+              </div>
+            </div>
+
+            <!-- Profile Grid -->
+            <div class="profile-grid">
+              <!-- Left Column: User Identity Card -->
+              <div class="profile-card identity-card">
+                <div class="profile-avatar-large" id="profileAvatarLarge">G</div>
+                <h3 id="profileNameDisplay">Guest Traveler</h3>
+                <p class="profile-email" id="profileEmailDisplay">Sign in to sync your trips across all devices</p>
+                <div class="profile-badge-row">
+                  <span class="profile-tier-badge" id="profileRoleBadge">Standard Traveler</span>
+                  <span class="profile-trips-badge" id="profileTripsBadge">0 Saved Trips</span>
+                </div>
+
+                <div class="profile-identity-actions">
+                  <button type="button" class="btn btn-primary" id="btnProfileAuthAction">Sign In / Register</button>
+                  <button type="button" class="btn btn-soft" id="btnProfileViewTrips" onclick="window.location.hash='#trips'">View My Trips</button>
+                </div>
+              </div>
+
+              <!-- Right Column: Preferences Form -->
+              <div class="profile-card preferences-card">
+                <div class="card-title-row">
+                  <h3>Travel Preferences &amp; Defaults</h3>
+                  <span class="text-muted text-sm">Applied automatically when generating new itineraries</span>
+                </div>
+
+                <form id="profilePrefsForm">
+                  <div class="form-row form-grid-2">
+                    <div class="form-group">
+                      <label for="profNameInput">Full Name</label>
+                      <input type="text" id="profNameInput" placeholder="Aarav Sharma" />
+                    </div>
+                    <div class="form-group">
+                      <label for="profHomeCityInput">Home / Departure City</label>
+                      <input type="text" id="profHomeCityInput" list="indianDestinationsList" placeholder="Delhi" value="Delhi" />
+                    </div>
+                  </div>
+
+                  <div class="form-row form-grid-2">
+                    <div class="form-group">
+                      <label for="profCurrencySelect">Default Currency</label>
+                      <select id="profCurrencySelect">
+                        <option value="INR" selected>₹ INR - Indian Rupee</option>
+                        <option value="USD">$ USD - US Dollar</option>
+                        <option value="EUR">€ EUR - Euro</option>
+                        <option value="GBP">£ GBP - British Pound</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="profPaceSelect">Default Travel Pace</label>
+                      <select id="profPaceSelect">
+                        <option value="relaxed">Relaxed (Slow Exploration)</option>
+                        <option value="balanced" selected>Balanced (Standard Sightseeing)</option>
+                        <option value="fast">Fast (Action Packed Highlights)</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="preferences-toggles-list">
+                    <label class="toggle-item">
+                      <input type="checkbox" id="profPrefGrounding" checked />
+                      <span class="toggle-text">
+                        <strong>Deterministic Rail &amp; Hotel Grounding</strong>
+                        <small>Strictly ground transit on verified IRCTC schedules and room rates.</small>
+                      </span>
+                    </label>
+                    <label class="toggle-item">
+                      <input type="checkbox" id="profPrefOffline" checked />
+                      <span class="toggle-text">
+                        <strong>Offline Local Caching</strong>
+                        <small>Cache itineraries and expenses locally in browser storage.</small>
+                      </span>
+                    </label>
+                  </div>
+
+                  <div class="profile-form-footer">
+                    <button type="submit" class="btn btn-primary" id="btnSaveProfile">Save Preferences</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="btnClearLocalData">Clear Local Cache</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+             SCREEN 11: UNIFIED ADMIN CONSOLE (#viewAdmin)
+             ============================================================ -->
+        <section class="view-panel" id="viewAdmin">
+          <div class="admin-view-container">
+            <!-- Header Row -->
+            <div class="view-header-row">
+              <div class="view-header-text">
+                <h2>Unified System Admin &amp; Intelligence Console</h2>
+                <p>Operational telemetry, registered traveler accounts, saved itineraries, and grounded catalog status.</p>
+              </div>
+              <div class="admin-cluster-status">
+                <span class="pulse-dot"></span>
+                <span id="adminClusterLabel">Cluster Operational &middot; ACID Persistent</span>
+              </div>
+            </div>
+
+            <!-- Unified Admin Navigation Tabs Bar -->
+            <div class="admin-tabs-bar" id="adminTabsBar">
+              <button type="button" class="tab-btn active" data-atab="telemetry">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <span>Telemetry &amp; Health</span>
+              </button>
+              <button type="button" class="tab-btn" data-atab="users">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>Traveler Accounts</span>
+              </button>
+              <button type="button" class="tab-btn" data-atab="trips">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><polyline points="10 2 10 10 13 7 16 10 16 2"/></svg>
+                <span>Itineraries Monitor</span>
+              </button>
+              <button type="button" class="tab-btn" data-atab="catalogs">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                <span>Grounded Catalogs</span>
+              </button>
+              <button type="button" class="tab-btn" data-atab="environment">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                <span>Environment &amp; Keys</span>
+              </button>
+            </div>
+
+            <!-- TAB 1: TELEMETRY & HEALTH -->
+            <div class="admin-tab-pane active" id="paneTelemetry">
+              <div class="admin-kpi-grid">
+                <div class="admin-kpi-card">
+                  <div class="akpi-label">Registered Travelers</div>
+                  <div class="akpi-value" id="akpiUsersCount">12</div>
+                  <div class="akpi-sub">ACID Persistent Users</div>
+                </div>
+                <div class="admin-kpi-card highlight">
+                  <div class="akpi-label">Saved Itineraries</div>
+                  <div class="akpi-value" id="akpiTripsCount">3</div>
+                  <div class="akpi-sub">Total Database Records</div>
+                </div>
+                <div class="admin-kpi-card">
+                  <div class="akpi-label">Public Shared Links</div>
+                  <div class="akpi-value" id="akpiSharedCount">3</div>
+                  <div class="akpi-sub">Active Token Endpoints</div>
+                </div>
+                <div class="admin-kpi-card">
+                  <div class="akpi-label">Grounded Knowledge</div>
+                  <div class="akpi-value">30 / 85 / 37</div>
+                  <div class="akpi-sub">Places &middot; Hotels &middot; Trains</div>
+                </div>
+              </div>
+
+              <!-- Service Health Status Table -->
+              <div class="admin-table-card">
+                <div class="card-title-row">
+                  <h3>Microservice &amp; Engine Telemetry</h3>
+                  <button type="button" class="btn btn-soft btn-xs" id="btnRefreshTelemetry">Refresh Status</button>
+                </div>
+                <div class="table-responsive">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th>Service / Subsystem</th>
+                        <th>Engine / Technology</th>
+                        <th>Status</th>
+                        <th>Latency / Response</th>
+                        <th>Operational Role</th>
+                      </tr>
+                    </thead>
+                    <tbody id="telemetryTableBody">
+                      <tr>
+                        <td><strong>FastAPI Application</strong></td>
+                        <td>Uvicorn ASGI (Python 3.11)</td>
+                        <td><span class="status-badge ok">HEALTHY</span></td>
+                        <td>~4ms</td>
+                        <td>REST &amp; SPA Serving</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Database Layer</strong></td>
+                        <td>SQLite3 Persistent WAL</td>
+                        <td><span class="status-badge ok">HEALTHY</span></td>
+                        <td>&lt;1ms</td>
+                        <td>Users, Itineraries, Shares</td>
+                      </tr>
+                      <tr>
+                        <td><strong>LLM Agent Orchestrator</strong></td>
+                        <td>LangGraph Multi-Agent</td>
+                        <td><span class="status-badge ok">READY</span></td>
+                        <td>Deterministic Graph</td>
+                        <td>Flights, Hotels, Weather, Timetable</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Indian Railways Engine</strong></td>
+                        <td>IRCTC Curated Timetable</td>
+                        <td><span class="status-badge ok">ACTIVE</span></td>
+                        <td>Deterministic</td>
+                        <td>Vande Bharat &amp; Shatabdi</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 2: TRAVELER ACCOUNTS -->
+            <div class="admin-tab-pane" id="paneUsers" hidden>
+              <div class="admin-table-card">
+                <div class="card-title-row">
+                  <h3>Registered Travelers Directory</h3>
+                  <span class="text-muted text-sm" id="adminUsersCountLabel">12 Accounts</span>
+                </div>
+                <div class="table-responsive">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th>User ID</th>
+                        <th>Name &amp; Email</th>
+                        <th>Role</th>
+                        <th>Home City</th>
+                        <th>Default Currency</th>
+                        <th>Saved Trips</th>
+                        <th>Member Since</th>
+                        <th>Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody id="adminUsersTableBody">
+                      <!-- Rendered via JS -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 3: TRIPS & ITINERARIES MONITOR -->
+            <div class="admin-tab-pane" id="paneTrips" hidden>
+              <div class="admin-table-card">
+                <div class="card-title-row">
+                  <h3>Global Itineraries Registry</h3>
+                  <span class="text-muted text-sm" id="adminTripsCountLabel">3 Total Trips</span>
+                </div>
+                <div class="table-responsive">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th>Trip ID</th>
+                        <th>Destination</th>
+                        <th>Days</th>
+                        <th>Traveler / Owner</th>
+                        <th>Sharing</th>
+                        <th>Created</th>
+                        <th>Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody id="adminTripsTableBody">
+                      <!-- Rendered via JS -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 4: GROUNDED CATALOGS -->
+            <div class="admin-tab-pane" id="paneCatalogs" hidden>
+              <div class="admin-catalog-grid">
+                <div class="admin-cat-card">
+                  <div class="acat-header">
+                    <h4>30 Curated Indian Destinations</h4>
+                    <span class="calc-badge">places.json</span>
+                  </div>
+                  <p>Comprehensive geographic knowledge base covering coordinates, airport IATA gateways, railheads, and seasonal climate advisories.</p>
+                  <div class="acat-meta">
+                    <span>30 City Records</span>
+                    <span>100% Validated Gateways</span>
+                  </div>
+                </div>
+
+                <div class="admin-cat-card">
+                  <div class="acat-header">
+                    <h4>Curated Hotels &amp; Resorts</h4>
+                    <span class="calc-badge">hotels.json</span>
+                  </div>
+                  <p>85+ verified hotel properties across 14 top Indian destinations with verified nightly room rates, star ratings, and direct booking links.</p>
+                  <div class="acat-meta">
+                    <span>14 Destination Cities</span>
+                    <span>3 Tiers (Budget/Mid/Luxury)</span>
+                  </div>
+                </div>
+
+                <div class="admin-cat-card">
+                  <div class="acat-header">
+                    <h4>Indian Railways Timetable</h4>
+                    <span class="calc-badge">trains.json</span>
+                  </div>
+                  <p>37 direct intercity rail services covering Vande Bharat Express and Shatabdi corridors with departure/arrival times, travel durations, and operating days.</p>
+                  <div class="acat-meta">
+                    <span>37 High-Speed Services</span>
+                    <span>IRCTC Class Matrix</span>
+                  </div>
+                </div>
+
+                <div class="admin-cat-card">
+                  <div class="acat-header">
+                    <h4>Daily Spending Benchmarks</h4>
+                    <span class="calc-badge">daily_spend.json</span>
+                  </div>
+                  <p>Multi-currency lodging and daily spend benchmarks across INR, USD, EUR, and GBP for deterministic budget calculations.</p>
+                  <div class="acat-meta">
+                    <span>4 Supported Currencies</span>
+                    <span>Deterministic Math</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 5: ENVIRONMENT & CONFIG -->
+            <div class="admin-tab-pane" id="paneEnvironment" hidden>
+              <div class="admin-env-card">
+                <h3>Runtime Environment Specifications</h3>
+                <div class="env-specs-grid" id="envSpecsGrid">
+                  <div class="env-spec-item">
+                    <span class="spec-label">Operating Container:</span>
+                    <span class="spec-val">Docker (travelbrain-app-1)</span>
+                  </div>
+                  <div class="env-spec-item">
+                    <span class="spec-label">Python Interpreter:</span>
+                    <span class="spec-val" id="specPythonVer">Python 3.11</span>
+                  </div>
+                  <div class="env-spec-item">
+                    <span class="spec-label">FastAPI Host:</span>
+                    <span class="spec-val">0.0.0.0:8000</span>
+                  </div>
+                  <div class="env-spec-item">
+                    <span class="spec-label">Database Persistence:</span>
+                    <span class="spec-val">src/data/travelbrain.db (SQLite3 ACID)</span>
+                  </div>
+                  <div class="env-spec-item">
+                    <span class="spec-label">LangGraph Agent:</span>
+                    <span class="spec-val">Multi-Agent Workflow Active</span>
+                  </div>
+                  <div class="env-spec-item">
+                    <span class="spec-label">Security Model:</span>
+                    <span class="spec-val">HTTP-only JWT Cookies + PBKDF2 HMAC</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div><!-- /.views-container -->
+
+      <!-- ============================================================
+           MOBILE BOTTOM NAVIGATION BAR
+           ============================================================ -->
+      <nav class="bottom-nav" id="bottomNav">
+        <a href="#home" class="bnav-item" data-view="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>Home</span>
+        </a>
+        <a href="#landing" class="bnav-item" data-view="landing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>About</span>
+        </a>
+        <a href="#plan" class="bnav-item bnav-featured" data-view="plan">
+          <div class="bnav-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+          <span>Plan</span>
+        </a>
+        <a href="#trips" class="bnav-item" data-view="trips">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg>
+          <span>Trips</span>
+        </a>
+        <a href="#profile" class="bnav-item" data-view="profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Profile</span>
+        </a>
+      </nav>
+
+    </main>
+  </div><!-- /.layout -->
+
+  <!-- ============================================================
+       SCREEN 2: TABBED AUTHENTICATION MODAL (#authModal)
+       ============================================================ -->
+  <div class="modal-scrim" id="authScrim" hidden></div>
+  <div class="modal auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle" hidden>
+    <div class="modal-head">
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tabLogin" type="button">Sign In</button>
+        <button class="auth-tab" id="tabSignup" type="button">Create Account</button>
+      </div>
+      <button class="icon-btn" id="authClose" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="modal-body auth-modal-body">
+      <div class="auth-alert" id="authAlert" hidden></div>
+
+      <form id="authForm" autocomplete="on">
+        <div class="auth-field" id="signupNameGroup" hidden>
+          <label for="authName">Full Name</label>
+          <input type="text" id="authName" placeholder="Aarav Sharma" autocomplete="name" />
+        </div>
+
+        <div class="auth-field">
+          <label for="authEmail">Email Address</label>
+          <input type="email" id="authEmail" placeholder="aarav@example.com" required autocomplete="email" />
+        </div>
+
+        <div class="auth-field">
+          <label for="authPassword">Password</label>
+          <div class="pw-input-wrap">
+            <input type="password" id="authPassword" placeholder="••••••••" required autocomplete="current-password" />
+            <button class="icon-btn pw-toggle-btn" id="pwToggleBtn" type="button" aria-label="Toggle password visibility">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <small class="pw-hint" id="pwHint" hidden>Use at least 6 characters.</small>
+        </div>
+
+        <div class="auth-submit-wrap">
+          <button class="btn btn-primary btn-block" id="authSubmitBtn" type="submit">
+            <span class="btn-label" id="authSubmitLabel">Sign In</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- User Account Dropdown Menu -->
+  <div class="user-menu-dropdown" id="userMenuDropdown" hidden>
+    <div class="menu-user-info">
+      <strong id="menuUserName">Aarav Sharma</strong>
+      <small id="menuUserEmail">aarav@example.com</small>
+    </div>
+    <div class="menu-divider"></div>
+    <a href="#home" class="menu-item">Dashboard</a>
+    <a href="#trips" class="menu-item">My Saved Trips</a>
+    <a href="#profile" class="menu-item">Profile &amp; Settings</a>
+    <div class="menu-divider"></div>
+    <button class="menu-item menu-danger" id="menuSignOutBtn" type="button">Sign Out</button>
+  </div>
+
+  <!-- ============================================================
+       API SETTINGS MODAL
+       ============================================================ -->
+  <div class="modal-scrim" id="settingsScrim" hidden></div>
+  <div class="modal" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+    <div class="modal-head">
+      <div class="modal-heading">
+        <h2 id="settingsTitle">API Configuration</h2>
+        <p>Session keys stay in server memory for this browser session only.</p>
+      </div>
+      <button class="icon-btn" id="settingsClose" type="button" aria-label="Close settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="modal-body" id="credList"></div>
+
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-sm" id="settingsReset" type="button">Use server .env</button>
+      <button class="btn btn-primary btn-sm" id="settingsSave" type="button">
+        <span class="btn-label">Save for this session</span>
+        <span class="spinner" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/static/js/markdown.js"></script>
+  <script src="/static/js/app.js?v=21"></script>
+</body>
+</html>

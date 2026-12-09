@@ -1,0 +1,801 @@
+{
+  "_meta": {
+    "source": "Curated verified property listings, official hotel websites & booking directories",
+    "verified_on": "2026-10-31",
+    "note": "Nightly rates reflect typical standard double-occupancy room prices in local currency."
+  },
+  "places": {
+    "manali": {
+      "budget": [
+        {
+          "name": "Zostel Manali (Old Manali)",
+          "area": "Old Manali",
+          "rating": 4.5,
+          "price": 1400,
+          "currency": "INR",
+          "url": "https://www.zostel.com/zostel/manali/"
+        },
+        {
+          "name": "The Hosteller Manali",
+          "area": "Aleo",
+          "rating": 4.3,
+          "price": 1600,
+          "currency": "INR",
+          "url": "https://www.thehosteller.com/hostels/the-hosteller-manali/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Snow Valley Resorts",
+          "area": "Log Huts Area",
+          "rating": 4.4,
+          "price": 4200,
+          "currency": "INR",
+          "url": "https://www.snowvalleyresorts.com/manali/"
+        },
+        {
+          "name": "Apple Country Resorts",
+          "area": "Log Huts Area",
+          "rating": 4.3,
+          "price": 5500,
+          "currency": "INR",
+          "url": "https://applecountryresorts.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Himalayan Resort & Spa",
+          "area": "Hadimba Road",
+          "rating": 4.7,
+          "price": 16500,
+          "currency": "INR",
+          "url": "https://thehimalayan.com/"
+        },
+        {
+          "name": "Span Resort & Spa",
+          "area": "Baragarh, Kullu-Manali Highway",
+          "rating": 4.6,
+          "price": 22000,
+          "currency": "INR",
+          "url": "https://spanresorts.com/"
+        }
+      ]
+    },
+    "delhi": {
+      "budget": [
+        {
+          "name": "Bloomrooms @ New Delhi Station",
+          "area": "Paharganj / Central Delhi",
+          "rating": 4.2,
+          "price": 2800,
+          "currency": "INR",
+          "url": "https://www.bloomrooms.com/"
+        },
+        {
+          "name": "goSTOPS Delhi",
+          "area": "Daryaganj",
+          "rating": 4.1,
+          "price": 1500,
+          "currency": "INR",
+          "url": "https://gostops.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Ginger Hotel New Delhi (Railhead/CP)",
+          "area": "Central Delhi / Connaught Place",
+          "rating": 4.3,
+          "price": 3400,
+          "currency": "INR",
+          "url": "https://www.gingerhotels.com/"
+        },
+        {
+          "name": "Bloomrooms @ Janpath",
+          "area": "Janpath / Central Delhi",
+          "rating": 4.4,
+          "price": 3800,
+          "currency": "INR",
+          "url": "https://www.bloomrooms.com/"
+        },
+        {
+          "name": "Lemon Tree Premier Delhi Airport",
+          "area": "Aerocity",
+          "rating": 4.3,
+          "price": 5800,
+          "currency": "INR",
+          "url": "https://www.lemontreehotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Taj Mahal Hotel New Delhi",
+          "area": "Mansingh Road",
+          "rating": 4.8,
+          "price": 24000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "The Leela Palace New Delhi",
+          "area": "Chanakyapuri",
+          "rating": 4.9,
+          "price": 28000,
+          "currency": "INR",
+          "url": "https://www.theleela.com/"
+        }
+      ]
+    },
+    "shimla": {
+      "budget": [
+        {
+          "name": "Hotel Willow Banks",
+          "area": "Mall Road",
+          "rating": 4.3,
+          "price": 2800,
+          "currency": "INR",
+          "url": "https://willowbanks.com/"
+        },
+        {
+          "name": "The Hosteller Shimla",
+          "area": "Chotta Shimla",
+          "rating": 4.2,
+          "price": 1500,
+          "currency": "INR",
+          "url": "https://www.thehosteller.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Radisson Hotel Shimla",
+          "area": "Longwood",
+          "rating": 4.4,
+          "price": 7000,
+          "currency": "INR",
+          "url": "https://www.radissonhotels.com/"
+        },
+        {
+          "name": "Combermere Shimla",
+          "area": "The Mall",
+          "rating": 4.3,
+          "price": 6500,
+          "currency": "INR",
+          "url": "https://hotelcombermere.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Wildflower Hall, An Oberoi Resort",
+          "area": "Mashobra / Shimla",
+          "rating": 4.9,
+          "price": 32000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        },
+        {
+          "name": "The Oberoi Cecil",
+          "area": "Chaura Maidan",
+          "rating": 4.8,
+          "price": 22000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        }
+      ]
+    },
+    "goa": {
+      "budget": [
+        {
+          "name": "Zostel Goa (Morjim)",
+          "area": "Morjim Beach",
+          "rating": 4.4,
+          "price": 1800,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Pappi Chulo Hostel",
+          "area": "Vagator Beach",
+          "rating": 4.2,
+          "price": 1400,
+          "currency": "INR",
+          "url": "https://pappichulohostels.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Fairfield by Marriott Goa Anjuna",
+          "area": "Anjuna",
+          "rating": 4.4,
+          "price": 5800,
+          "currency": "INR",
+          "url": "https://www.marriott.com/"
+        },
+        {
+          "name": "Hard Rock Hotel Goa",
+          "area": "Calangute",
+          "rating": 4.3,
+          "price": 6800,
+          "currency": "INR",
+          "url": "https://www.hardrockhotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Taj Exotica Resort & Spa",
+          "area": "Benaulim, South Goa",
+          "rating": 4.8,
+          "price": 26000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "W Goa",
+          "area": "Vagator Beach",
+          "rating": 4.7,
+          "price": 24000,
+          "currency": "INR",
+          "url": "https://www.marriott.com/"
+        }
+      ]
+    },
+    "jaipur": {
+      "budget": [
+        {
+          "name": "Zostel Jaipur",
+          "area": "Hawa Mahal Road, Old City",
+          "rating": 4.4,
+          "price": 1200,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Umaid Bhawan - A Heritage Style Hotel",
+          "area": "Bani Park",
+          "rating": 4.3,
+          "price": 2600,
+          "currency": "INR",
+          "url": "https://umaidbhawan.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Alsisar Haveli - Heritage Hotel",
+          "area": "Sansar Chandra Road",
+          "rating": 4.5,
+          "price": 5500,
+          "currency": "INR",
+          "url": "https://alsisar.com/"
+        },
+        {
+          "name": "ITC Rajputana, A Luxury Collection Hotel",
+          "area": "Gopalbari",
+          "rating": 4.6,
+          "price": 8500,
+          "currency": "INR",
+          "url": "https://www.itchotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Rambagh Palace",
+          "area": "Bhawani Singh Road",
+          "rating": 4.9,
+          "price": 42000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "The Oberoi Rajvilas",
+          "area": "Goner Road",
+          "rating": 4.9,
+          "price": 45000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        }
+      ]
+    },
+    "agra": {
+      "budget": [
+        {
+          "name": "goSTOPS Agra",
+          "area": "Taj East Gate Road",
+          "rating": 4.2,
+          "price": 1100,
+          "currency": "INR",
+          "url": "https://gostops.com/"
+        },
+        {
+          "name": "Hotel Taj Resorts",
+          "area": "Near Taj East Gate",
+          "rating": 4.1,
+          "price": 2200,
+          "currency": "INR",
+          "url": "https://hoteltajresorts.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Courtyard by Marriott Agra",
+          "area": "Fatehabad Road",
+          "rating": 4.5,
+          "price": 5200,
+          "currency": "INR",
+          "url": "https://www.marriott.com/"
+        },
+        {
+          "name": "Crystal Sarovar Premiere",
+          "area": "Fatehabad Road",
+          "rating": 4.3,
+          "price": 4600,
+          "currency": "INR",
+          "url": "https://www.sarovarhotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Oberoi Amarvilas",
+          "area": "Taj East Gate Road",
+          "rating": 4.9,
+          "price": 48000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        },
+        {
+          "name": "ITC Mughal, A Luxury Collection Hotel",
+          "area": "Fatehabad Road",
+          "rating": 4.6,
+          "price": 14000,
+          "currency": "INR",
+          "url": "https://www.itchotels.com/"
+        }
+      ]
+    },
+    "udaipur": {
+      "budget": [
+        {
+          "name": "Zostel Udaipur",
+          "area": "Purohit Ji Ka Khurra, Old City",
+          "rating": 4.5,
+          "price": 1400,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Moustache Udaipur",
+          "area": "Gadiya Devra",
+          "rating": 4.3,
+          "price": 1500,
+          "currency": "INR",
+          "url": "https://moustacheescapes.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Fateh Garh - Heritage Resort",
+          "area": "Sisarma",
+          "rating": 4.5,
+          "price": 7500,
+          "currency": "INR",
+          "url": "https://fatehgarh.in/"
+        },
+        {
+          "name": "Chunda Palace",
+          "area": "Haridas Ji Ki Magri",
+          "rating": 4.6,
+          "price": 8500,
+          "currency": "INR",
+          "url": "https://chundapalace.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Taj Lake Palace",
+          "area": "Lake Pichola",
+          "rating": 4.9,
+          "price": 46000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "The Oberoi Udaivilas",
+          "area": "Haridas Ji Ki Magri",
+          "rating": 4.9,
+          "price": 49000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        }
+      ]
+    },
+    "varanasi": {
+      "budget": [
+        {
+          "name": "goSTOPS Varanasi",
+          "area": "Assi Ghat Road",
+          "rating": 4.3,
+          "price": 1200,
+          "currency": "INR",
+          "url": "https://gostops.com/"
+        },
+        {
+          "name": "Stops Hostel Varanasi",
+          "area": "Bhadaini",
+          "rating": 4.2,
+          "price": 1300,
+          "currency": "INR",
+          "url": "https://www.hostelworld.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Radisson Hotel Varanasi",
+          "area": "Cantonment",
+          "rating": 4.4,
+          "price": 6200,
+          "currency": "INR",
+          "url": "https://www.radissonhotels.com/"
+        },
+        {
+          "name": "BrijRama Palace - A Heritage Hotel",
+          "area": "Darbhanga Ghat",
+          "rating": 4.8,
+          "price": 14000,
+          "currency": "INR",
+          "url": "https://brijhotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Taj Ganges, Varanasi",
+          "area": "Nadesar Palace Grounds",
+          "rating": 4.7,
+          "price": 18000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "Taj Nadesar Palace",
+          "area": "Nadesar",
+          "rating": 4.9,
+          "price": 45000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        }
+      ]
+    },
+    "mumbai": {
+      "budget": [
+        {
+          "name": "Zostel Mumbai",
+          "area": "Andheri East",
+          "rating": 4.3,
+          "price": 1600,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Hotel Suba Palace",
+          "area": "Colaba / Gateway of India",
+          "rating": 4.2,
+          "price": 3800,
+          "currency": "INR",
+          "url": "https://subahotels.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Trident Nariman Point",
+          "area": "Nariman Point / Marine Drive",
+          "rating": 4.7,
+          "price": 11500,
+          "currency": "INR",
+          "url": "https://www.tridenthotels.com/"
+        },
+        {
+          "name": "The Fern Residency",
+          "area": "Chembur",
+          "rating": 4.2,
+          "price": 5500,
+          "currency": "INR",
+          "url": "https://www.fernhotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Taj Mahal Palace",
+          "area": "Apollo Bunder, Colaba",
+          "rating": 4.9,
+          "price": 32000,
+          "currency": "INR",
+          "url": "https://www.tajhotels.com/"
+        },
+        {
+          "name": "The Oberoi Mumbai",
+          "area": "Nariman Point",
+          "rating": 4.9,
+          "price": 28000,
+          "currency": "INR",
+          "url": "https://www.oberoihotels.com/"
+        }
+      ]
+    },
+    "bengaluru": {
+      "budget": [
+        {
+          "name": "Zostel Bangalore",
+          "area": "Indiranagar",
+          "rating": 4.4,
+          "price": 1400,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Ginger Bangalore",
+          "area": "Inner Ring Road",
+          "rating": 4.1,
+          "price": 2800,
+          "currency": "INR",
+          "url": "https://www.gingerhotels.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "The Chancery Pavilion",
+          "area": "Residency Road",
+          "rating": 4.3,
+          "price": 5500,
+          "currency": "INR",
+          "url": "https://chanceryhotels.com/"
+        },
+        {
+          "name": "Lemon Tree Premier Ulsoor Lake",
+          "area": "Ulsoor",
+          "rating": 4.3,
+          "price": 5800,
+          "currency": "INR",
+          "url": "https://www.lemontreehotels.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Leela Palace Bengaluru",
+          "area": "Old Airport Road",
+          "rating": 4.9,
+          "price": 24000,
+          "currency": "INR",
+          "url": "https://www.theleela.com/"
+        },
+        {
+          "name": "ITC Gardenia, A Luxury Collection Hotel",
+          "area": "Residency Road",
+          "rating": 4.8,
+          "price": 19000,
+          "currency": "INR",
+          "url": "https://www.itchotels.com/"
+        }
+      ]
+    },
+    "ooty": {
+      "budget": [
+        {
+          "name": "Zostel Ooty",
+          "area": "Fern Hill",
+          "rating": 4.4,
+          "price": 1400,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Hotel Lakeview",
+          "area": "West Lake Road",
+          "rating": 4.0,
+          "price": 2200,
+          "currency": "INR",
+          "url": "https://hotellakeview.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Fortune Resort Sullivan Court",
+          "area": "Rose Garden Road",
+          "rating": 4.4,
+          "price": 6500,
+          "currency": "INR",
+          "url": "https://www.fortunehotels.in/"
+        },
+        {
+          "name": "Sterling Ooty Fern Hill",
+          "area": "Fern Hill",
+          "rating": 4.3,
+          "price": 5800,
+          "currency": "INR",
+          "url": "https://www.sterlingholidays.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Savoy - IHCL SeleQtions",
+          "area": "Sylks Road",
+          "rating": 4.7,
+          "price": 18000,
+          "currency": "INR",
+          "url": "https://www.seleqtionshotels.com/"
+        },
+        {
+          "name": "Ferrnhills Royale Palace",
+          "area": "Ferrnhills Post",
+          "rating": 4.6,
+          "price": 16000,
+          "currency": "INR",
+          "url": "https://ferrnhillsroyale.com/"
+        }
+      ]
+    },
+    "munnar": {
+      "budget": [
+        {
+          "name": "Zostel Munnar",
+          "area": "Chithirapuram",
+          "rating": 4.4,
+          "price": 1500,
+          "currency": "INR",
+          "url": "https://www.zostel.com/"
+        },
+        {
+          "name": "Green Ridge Holiday Home",
+          "area": "Munnar Town",
+          "rating": 4.1,
+          "price": 2400,
+          "currency": "INR",
+          "url": "https://greenridge.in/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Tea County Munnar (KTDC)",
+          "area": "Munnar Hills",
+          "rating": 4.4,
+          "price": 5500,
+          "currency": "INR",
+          "url": "https://www.ktdc.com/"
+        },
+        {
+          "name": "Fragrant Nature Munnar",
+          "area": "Pothamedu",
+          "rating": 4.6,
+          "price": 7500,
+          "currency": "INR",
+          "url": "https://www.fragrantnature.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "Blanket Luxury Hotel & Spa",
+          "area": "Attukad Waterfalls Road",
+          "rating": 4.8,
+          "price": 14500,
+          "currency": "INR",
+          "url": "https://blanketmunnar.com/"
+        },
+        {
+          "name": "The Panoramic Getaway",
+          "area": "Chithirapuram",
+          "rating": 4.7,
+          "price": 13000,
+          "currency": "INR",
+          "url": "https://thepanoramicgetaway.com/"
+        }
+      ]
+    },
+    "paris": {
+      "budget": [
+        {
+          "name": "Generator Paris",
+          "area": "10th Arrondissement / Canal Saint-Martin",
+          "rating": 4.2,
+          "price": 55,
+          "currency": "EUR",
+          "url": "https://staygenerator.com/hostels/paris"
+        },
+        {
+          "name": "Ibis Paris Tour Eiffel",
+          "area": "15th Arrondissement",
+          "rating": 4.1,
+          "price": 85,
+          "currency": "EUR",
+          "url": "https://all.accor.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "Hotel Le Walt",
+          "area": "7th Arrondissement / Invalides",
+          "rating": 4.6,
+          "price": 190,
+          "currency": "EUR",
+          "url": "https://www.lewaltparis.com/"
+        },
+        {
+          "name": "Hotel Saint-Louis en l'Isle",
+          "area": "Ile Saint-Louis",
+          "rating": 4.5,
+          "price": 175,
+          "currency": "EUR",
+          "url": "https://www.saintlouisenlisle.com/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "H\u00f4tel Plaza Ath\u00e9n\u00e9e",
+          "area": "Avenue Montaigne",
+          "rating": 4.9,
+          "price": 1400,
+          "currency": "EUR",
+          "url": "https://www.dorchestercollection.com/"
+        },
+        {
+          "name": "Le Meurice",
+          "area": "Rue de Rivoli",
+          "rating": 4.9,
+          "price": 1350,
+          "currency": "EUR",
+          "url": "https://www.dorchestercollection.com/"
+        }
+      ]
+    },
+    "london": {
+      "budget": [
+        {
+          "name": "Wombat's City Hostel London",
+          "area": "Tower Hill / East End",
+          "rating": 4.4,
+          "price": 45,
+          "currency": "GBP",
+          "url": "https://www.wombats-hostels.com/london"
+        },
+        {
+          "name": "Premier Inn London Hub",
+          "area": "Covent Garden",
+          "rating": 4.3,
+          "price": 85,
+          "currency": "GBP",
+          "url": "https://www.premierinn.com/"
+        }
+      ],
+      "mid": [
+        {
+          "name": "The Hoxton, Holborn",
+          "area": "Holborn",
+          "rating": 4.5,
+          "price": 180,
+          "currency": "GBP",
+          "url": "https://thehoxton.com/"
+        },
+        {
+          "name": "Strand Palace Hotel",
+          "area": "The Strand / Covent Garden",
+          "rating": 4.3,
+          "price": 165,
+          "currency": "GBP",
+          "url": "https://www.strandpalacehotel.co.uk/"
+        }
+      ],
+      "luxury": [
+        {
+          "name": "The Ritz London",
+          "area": "Piccadilly",
+          "rating": 4.9,
+          "price": 850,
+          "currency": "GBP",
+          "url": "https://www.theritzlondon.com/"
+        },
+        {
+          "name": "The Savoy",
+          "area": "Strand",
+          "rating": 4.8,
+          "price": 750,
+          "currency": "GBP",
+          "url": "https://www.thesavoylondon.com/"
+        }
+      ]
+    }
+  }
+}
